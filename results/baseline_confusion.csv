@@ -1,37 +1,1054 @@
-protocol,train_sensor,test_sensor,true,pred,count
-LODO,reference,reference,DJI Flip,DJI Flip,525
-LODO,reference,reference,DJI Flip,DJI Neo 2,2
-LODO,reference,reference,DJI Flip,DJI Mini 4 Pro,0
-LODO,reference,reference,DJI Neo 2,DJI Flip,1
-LODO,reference,reference,DJI Neo 2,DJI Neo 2,487
-LODO,reference,reference,DJI Neo 2,DJI Mini 4 Pro,4
-LODO,reference,reference,DJI Mini 4 Pro,DJI Flip,0
-LODO,reference,reference,DJI Mini 4 Pro,DJI Neo 2,0
-LODO,reference,reference,DJI Mini 4 Pro,DJI Mini 4 Pro,509
-LODO-cross-sensor,reference,array,DJI Flip,DJI Flip,302
-LODO-cross-sensor,reference,array,DJI Flip,DJI Neo 2,150
-LODO-cross-sensor,reference,array,DJI Flip,DJI Mini 4 Pro,73
-LODO-cross-sensor,reference,array,DJI Neo 2,DJI Flip,0
-LODO-cross-sensor,reference,array,DJI Neo 2,DJI Neo 2,503
-LODO-cross-sensor,reference,array,DJI Neo 2,DJI Mini 4 Pro,5
-LODO-cross-sensor,reference,array,DJI Mini 4 Pro,DJI Flip,0
-LODO-cross-sensor,reference,array,DJI Mini 4 Pro,DJI Neo 2,0
-LODO-cross-sensor,reference,array,DJI Mini 4 Pro,DJI Mini 4 Pro,498
-LODO-cross-sensor,array,reference,DJI Flip,DJI Flip,524
-LODO-cross-sensor,array,reference,DJI Flip,DJI Neo 2,3
-LODO-cross-sensor,array,reference,DJI Flip,DJI Mini 4 Pro,0
-LODO-cross-sensor,array,reference,DJI Neo 2,DJI Flip,7
-LODO-cross-sensor,array,reference,DJI Neo 2,DJI Neo 2,479
-LODO-cross-sensor,array,reference,DJI Neo 2,DJI Mini 4 Pro,6
-LODO-cross-sensor,array,reference,DJI Mini 4 Pro,DJI Flip,6
-LODO-cross-sensor,array,reference,DJI Mini 4 Pro,DJI Neo 2,20
-LODO-cross-sensor,array,reference,DJI Mini 4 Pro,DJI Mini 4 Pro,483
-LODO,array,array,DJI Flip,DJI Flip,523
-LODO,array,array,DJI Flip,DJI Neo 2,1
-LODO,array,array,DJI Flip,DJI Mini 4 Pro,1
-LODO,array,array,DJI Neo 2,DJI Flip,0
-LODO,array,array,DJI Neo 2,DJI Neo 2,503
-LODO,array,array,DJI Neo 2,DJI Mini 4 Pro,5
-LODO,array,array,DJI Mini 4 Pro,DJI Flip,1
-LODO,array,array,DJI Mini 4 Pro,DJI Neo 2,0
-LODO,array,array,DJI Mini 4 Pro,DJI Mini 4 Pro,497
+protocol,model,train_sensor,test_sensor,train_slot,test_slot,held_out_distance,true,pred,count
+random,logreg,reference,reference,0,0,pooled,DJI Flip,DJI Flip,525
+random,logreg,reference,reference,0,0,pooled,DJI Flip,DJI Neo 2,1
+random,logreg,reference,reference,0,0,pooled,DJI Flip,DJI Mini 4 Pro,1
+random,logreg,reference,reference,0,0,pooled,DJI Neo 2,DJI Flip,0
+random,logreg,reference,reference,0,0,pooled,DJI Neo 2,DJI Neo 2,490
+random,logreg,reference,reference,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,2
+random,logreg,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+random,logreg,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+random,logreg,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,509
+random,logreg,array,array,0,0,pooled,DJI Flip,DJI Flip,524
+random,logreg,array,array,0,0,pooled,DJI Flip,DJI Neo 2,1
+random,logreg,array,array,0,0,pooled,DJI Flip,DJI Mini 4 Pro,0
+random,logreg,array,array,0,0,pooled,DJI Neo 2,DJI Flip,0
+random,logreg,array,array,0,0,pooled,DJI Neo 2,DJI Neo 2,508
+random,logreg,array,array,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+random,logreg,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Flip,1
+random,logreg,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+random,logreg,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,497
+random,logreg,array,array,1,1,pooled,DJI Flip,DJI Flip,524
+random,logreg,array,array,1,1,pooled,DJI Flip,DJI Neo 2,1
+random,logreg,array,array,1,1,pooled,DJI Flip,DJI Mini 4 Pro,0
+random,logreg,array,array,1,1,pooled,DJI Neo 2,DJI Flip,0
+random,logreg,array,array,1,1,pooled,DJI Neo 2,DJI Neo 2,508
+random,logreg,array,array,1,1,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+random,logreg,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Flip,0
+random,logreg,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+random,logreg,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+LODO,logreg,reference,reference,0,0,2m,DJI Flip,DJI Flip,182
+LODO,logreg,reference,reference,0,0,2m,DJI Flip,DJI Neo 2,1
+LODO,logreg,reference,reference,0,0,2m,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,reference,reference,0,0,2m,DJI Neo 2,DJI Flip,0
+LODO,logreg,reference,reference,0,0,2m,DJI Neo 2,DJI Neo 2,167
+LODO,logreg,reference,reference,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO,logreg,reference,reference,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,reference,reference,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,reference,reference,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO,logreg,reference,reference,0,0,5m,DJI Flip,DJI Flip,174
+LODO,logreg,reference,reference,0,0,5m,DJI Flip,DJI Neo 2,0
+LODO,logreg,reference,reference,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,reference,reference,0,0,5m,DJI Neo 2,DJI Flip,1
+LODO,logreg,reference,reference,0,0,5m,DJI Neo 2,DJI Neo 2,159
+LODO,logreg,reference,reference,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO,logreg,reference,reference,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,reference,reference,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,reference,reference,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO,logreg,reference,reference,0,0,10m,DJI Flip,DJI Flip,169
+LODO,logreg,reference,reference,0,0,10m,DJI Flip,DJI Neo 2,1
+LODO,logreg,reference,reference,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,reference,reference,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO,logreg,reference,reference,0,0,10m,DJI Neo 2,DJI Neo 2,161
+LODO,logreg,reference,reference,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,logreg,reference,reference,0,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,reference,reference,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,reference,reference,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO,logreg,reference,reference,0,0,pooled,DJI Flip,DJI Flip,525
+LODO,logreg,reference,reference,0,0,pooled,DJI Flip,DJI Neo 2,2
+LODO,logreg,reference,reference,0,0,pooled,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,reference,reference,0,0,pooled,DJI Neo 2,DJI Flip,1
+LODO,logreg,reference,reference,0,0,pooled,DJI Neo 2,DJI Neo 2,487
+LODO,logreg,reference,reference,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,4
+LODO,logreg,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,509
+LODO,logreg,array,array,0,0,2m,DJI Flip,DJI Flip,181
+LODO,logreg,array,array,0,0,2m,DJI Flip,DJI Neo 2,1
+LODO,logreg,array,array,0,0,2m,DJI Flip,DJI Mini 4 Pro,1
+LODO,logreg,array,array,0,0,2m,DJI Neo 2,DJI Flip,0
+LODO,logreg,array,array,0,0,2m,DJI Neo 2,DJI Neo 2,169
+LODO,logreg,array,array,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,1
+LODO,logreg,array,array,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,array,array,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,array,array,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO,logreg,array,array,0,0,5m,DJI Flip,DJI Flip,172
+LODO,logreg,array,array,0,0,5m,DJI Flip,DJI Neo 2,0
+LODO,logreg,array,array,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,array,array,0,0,5m,DJI Neo 2,DJI Flip,0
+LODO,logreg,array,array,0,0,5m,DJI Neo 2,DJI Neo 2,162
+LODO,logreg,array,array,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,4
+LODO,logreg,array,array,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,array,array,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,array,array,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO,logreg,array,array,0,0,10m,DJI Flip,DJI Flip,170
+LODO,logreg,array,array,0,0,10m,DJI Flip,DJI Neo 2,0
+LODO,logreg,array,array,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,array,array,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO,logreg,array,array,0,0,10m,DJI Neo 2,DJI Neo 2,172
+LODO,logreg,array,array,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,logreg,array,array,0,0,10m,DJI Mini 4 Pro,DJI Flip,1
+LODO,logreg,array,array,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,array,array,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,168
+LODO,logreg,array,array,0,0,pooled,DJI Flip,DJI Flip,523
+LODO,logreg,array,array,0,0,pooled,DJI Flip,DJI Neo 2,1
+LODO,logreg,array,array,0,0,pooled,DJI Flip,DJI Mini 4 Pro,1
+LODO,logreg,array,array,0,0,pooled,DJI Neo 2,DJI Flip,0
+LODO,logreg,array,array,0,0,pooled,DJI Neo 2,DJI Neo 2,503
+LODO,logreg,array,array,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,5
+LODO,logreg,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Flip,1
+LODO,logreg,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,497
+LODO,logreg,array,array,1,1,2m,DJI Flip,DJI Flip,182
+LODO,logreg,array,array,1,1,2m,DJI Flip,DJI Neo 2,1
+LODO,logreg,array,array,1,1,2m,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,array,array,1,1,2m,DJI Neo 2,DJI Flip,0
+LODO,logreg,array,array,1,1,2m,DJI Neo 2,DJI Neo 2,170
+LODO,logreg,array,array,1,1,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,logreg,array,array,1,1,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,array,array,1,1,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,array,array,1,1,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO,logreg,array,array,1,1,5m,DJI Flip,DJI Flip,172
+LODO,logreg,array,array,1,1,5m,DJI Flip,DJI Neo 2,0
+LODO,logreg,array,array,1,1,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,array,array,1,1,5m,DJI Neo 2,DJI Flip,0
+LODO,logreg,array,array,1,1,5m,DJI Neo 2,DJI Neo 2,166
+LODO,logreg,array,array,1,1,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,logreg,array,array,1,1,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,array,array,1,1,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,array,array,1,1,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO,logreg,array,array,1,1,10m,DJI Flip,DJI Flip,170
+LODO,logreg,array,array,1,1,10m,DJI Flip,DJI Neo 2,0
+LODO,logreg,array,array,1,1,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,array,array,1,1,10m,DJI Neo 2,DJI Flip,0
+LODO,logreg,array,array,1,1,10m,DJI Neo 2,DJI Neo 2,172
+LODO,logreg,array,array,1,1,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,logreg,array,array,1,1,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,array,array,1,1,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,array,array,1,1,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO,logreg,array,array,1,1,pooled,DJI Flip,DJI Flip,524
+LODO,logreg,array,array,1,1,pooled,DJI Flip,DJI Neo 2,1
+LODO,logreg,array,array,1,1,pooled,DJI Flip,DJI Mini 4 Pro,0
+LODO,logreg,array,array,1,1,pooled,DJI Neo 2,DJI Flip,0
+LODO,logreg,array,array,1,1,pooled,DJI Neo 2,DJI Neo 2,508
+LODO,logreg,array,array,1,1,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,logreg,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO,logreg,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,logreg,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+LODO-cross-sensor,logreg,reference,array,0,0,2m,DJI Flip,DJI Flip,75
+LODO-cross-sensor,logreg,reference,array,0,0,2m,DJI Flip,DJI Neo 2,35
+LODO-cross-sensor,logreg,reference,array,0,0,2m,DJI Flip,DJI Mini 4 Pro,73
+LODO-cross-sensor,logreg,reference,array,0,0,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,0,2m,DJI Neo 2,DJI Neo 2,167
+LODO-cross-sensor,logreg,reference,array,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,3
+LODO-cross-sensor,logreg,reference,array,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,logreg,reference,array,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-sensor,logreg,reference,array,0,0,5m,DJI Flip,DJI Flip,84
+LODO-cross-sensor,logreg,reference,array,0,0,5m,DJI Flip,DJI Neo 2,88
+LODO-cross-sensor,logreg,reference,array,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,reference,array,0,0,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,0,5m,DJI Neo 2,DJI Neo 2,164
+LODO-cross-sensor,logreg,reference,array,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO-cross-sensor,logreg,reference,array,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,logreg,reference,array,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO-cross-sensor,logreg,reference,array,0,0,10m,DJI Flip,DJI Flip,143
+LODO-cross-sensor,logreg,reference,array,0,0,10m,DJI Flip,DJI Neo 2,27
+LODO-cross-sensor,logreg,reference,array,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,reference,array,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,0,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-sensor,logreg,reference,array,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,reference,array,0,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,logreg,reference,array,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO-cross-sensor,logreg,reference,array,0,0,pooled,DJI Flip,DJI Flip,302
+LODO-cross-sensor,logreg,reference,array,0,0,pooled,DJI Flip,DJI Neo 2,150
+LODO-cross-sensor,logreg,reference,array,0,0,pooled,DJI Flip,DJI Mini 4 Pro,73
+LODO-cross-sensor,logreg,reference,array,0,0,pooled,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,0,pooled,DJI Neo 2,DJI Neo 2,503
+LODO-cross-sensor,logreg,reference,array,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,5
+LODO-cross-sensor,logreg,reference,array,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,logreg,reference,array,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+LODO-cross-sensor,logreg,array,reference,0,0,2m,DJI Flip,DJI Flip,180
+LODO-cross-sensor,logreg,array,reference,0,0,2m,DJI Flip,DJI Neo 2,3
+LODO-cross-sensor,logreg,array,reference,0,0,2m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,0,0,2m,DJI Neo 2,DJI Flip,3
+LODO-cross-sensor,logreg,array,reference,0,0,2m,DJI Neo 2,DJI Neo 2,166
+LODO-cross-sensor,logreg,array,reference,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,0,0,2m,DJI Mini 4 Pro,DJI Flip,2
+LODO-cross-sensor,logreg,array,reference,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,6
+LODO-cross-sensor,logreg,array,reference,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,162
+LODO-cross-sensor,logreg,array,reference,0,0,5m,DJI Flip,DJI Flip,174
+LODO-cross-sensor,logreg,array,reference,0,0,5m,DJI Flip,DJI Neo 2,0
+LODO-cross-sensor,logreg,array,reference,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,0,0,5m,DJI Neo 2,DJI Flip,3
+LODO-cross-sensor,logreg,array,reference,0,0,5m,DJI Neo 2,DJI Neo 2,155
+LODO-cross-sensor,logreg,array,reference,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,4
+LODO-cross-sensor,logreg,array,reference,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,array,reference,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,2
+LODO-cross-sensor,logreg,array,reference,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,168
+LODO-cross-sensor,logreg,array,reference,0,0,10m,DJI Flip,DJI Flip,170
+LODO-cross-sensor,logreg,array,reference,0,0,10m,DJI Flip,DJI Neo 2,0
+LODO-cross-sensor,logreg,array,reference,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,0,0,10m,DJI Neo 2,DJI Flip,1
+LODO-cross-sensor,logreg,array,reference,0,0,10m,DJI Neo 2,DJI Neo 2,158
+LODO-cross-sensor,logreg,array,reference,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO-cross-sensor,logreg,array,reference,0,0,10m,DJI Mini 4 Pro,DJI Flip,4
+LODO-cross-sensor,logreg,array,reference,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,12
+LODO-cross-sensor,logreg,array,reference,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,153
+LODO-cross-sensor,logreg,array,reference,0,0,pooled,DJI Flip,DJI Flip,524
+LODO-cross-sensor,logreg,array,reference,0,0,pooled,DJI Flip,DJI Neo 2,3
+LODO-cross-sensor,logreg,array,reference,0,0,pooled,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,0,0,pooled,DJI Neo 2,DJI Flip,7
+LODO-cross-sensor,logreg,array,reference,0,0,pooled,DJI Neo 2,DJI Neo 2,479
+LODO-cross-sensor,logreg,array,reference,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,6
+LODO-cross-sensor,logreg,array,reference,0,0,pooled,DJI Mini 4 Pro,DJI Flip,6
+LODO-cross-sensor,logreg,array,reference,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,20
+LODO-cross-sensor,logreg,array,reference,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,483
+LODO-cross-sensor,logreg,reference,array,0,1,2m,DJI Flip,DJI Flip,19
+LODO-cross-sensor,logreg,reference,array,0,1,2m,DJI Flip,DJI Neo 2,140
+LODO-cross-sensor,logreg,reference,array,0,1,2m,DJI Flip,DJI Mini 4 Pro,24
+LODO-cross-sensor,logreg,reference,array,0,1,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,1,2m,DJI Neo 2,DJI Neo 2,167
+LODO-cross-sensor,logreg,reference,array,0,1,2m,DJI Neo 2,DJI Mini 4 Pro,3
+LODO-cross-sensor,logreg,reference,array,0,1,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,1,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,logreg,reference,array,0,1,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-sensor,logreg,reference,array,0,1,5m,DJI Flip,DJI Flip,86
+LODO-cross-sensor,logreg,reference,array,0,1,5m,DJI Flip,DJI Neo 2,86
+LODO-cross-sensor,logreg,reference,array,0,1,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,reference,array,0,1,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,1,5m,DJI Neo 2,DJI Neo 2,164
+LODO-cross-sensor,logreg,reference,array,0,1,5m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO-cross-sensor,logreg,reference,array,0,1,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,1,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,logreg,reference,array,0,1,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO-cross-sensor,logreg,reference,array,0,1,10m,DJI Flip,DJI Flip,132
+LODO-cross-sensor,logreg,reference,array,0,1,10m,DJI Flip,DJI Neo 2,38
+LODO-cross-sensor,logreg,reference,array,0,1,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,reference,array,0,1,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,1,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-sensor,logreg,reference,array,0,1,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,reference,array,0,1,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,1,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,logreg,reference,array,0,1,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO-cross-sensor,logreg,reference,array,0,1,pooled,DJI Flip,DJI Flip,237
+LODO-cross-sensor,logreg,reference,array,0,1,pooled,DJI Flip,DJI Neo 2,264
+LODO-cross-sensor,logreg,reference,array,0,1,pooled,DJI Flip,DJI Mini 4 Pro,24
+LODO-cross-sensor,logreg,reference,array,0,1,pooled,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,1,pooled,DJI Neo 2,DJI Neo 2,503
+LODO-cross-sensor,logreg,reference,array,0,1,pooled,DJI Neo 2,DJI Mini 4 Pro,5
+LODO-cross-sensor,logreg,reference,array,0,1,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,reference,array,0,1,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,logreg,reference,array,0,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+LODO-cross-sensor,logreg,array,reference,1,0,2m,DJI Flip,DJI Flip,178
+LODO-cross-sensor,logreg,array,reference,1,0,2m,DJI Flip,DJI Neo 2,5
+LODO-cross-sensor,logreg,array,reference,1,0,2m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,1,0,2m,DJI Neo 2,DJI Flip,3
+LODO-cross-sensor,logreg,array,reference,1,0,2m,DJI Neo 2,DJI Neo 2,166
+LODO-cross-sensor,logreg,array,reference,1,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,1,0,2m,DJI Mini 4 Pro,DJI Flip,1
+LODO-cross-sensor,logreg,array,reference,1,0,2m,DJI Mini 4 Pro,DJI Neo 2,6
+LODO-cross-sensor,logreg,array,reference,1,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,163
+LODO-cross-sensor,logreg,array,reference,1,0,5m,DJI Flip,DJI Flip,174
+LODO-cross-sensor,logreg,array,reference,1,0,5m,DJI Flip,DJI Neo 2,0
+LODO-cross-sensor,logreg,array,reference,1,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,1,0,5m,DJI Neo 2,DJI Flip,3
+LODO-cross-sensor,logreg,array,reference,1,0,5m,DJI Neo 2,DJI Neo 2,157
+LODO-cross-sensor,logreg,array,reference,1,0,5m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO-cross-sensor,logreg,array,reference,1,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,logreg,array,reference,1,0,5m,DJI Mini 4 Pro,DJI Neo 2,8
+LODO-cross-sensor,logreg,array,reference,1,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,162
+LODO-cross-sensor,logreg,array,reference,1,0,10m,DJI Flip,DJI Flip,170
+LODO-cross-sensor,logreg,array,reference,1,0,10m,DJI Flip,DJI Neo 2,0
+LODO-cross-sensor,logreg,array,reference,1,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,1,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,logreg,array,reference,1,0,10m,DJI Neo 2,DJI Neo 2,159
+LODO-cross-sensor,logreg,array,reference,1,0,10m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO-cross-sensor,logreg,array,reference,1,0,10m,DJI Mini 4 Pro,DJI Flip,3
+LODO-cross-sensor,logreg,array,reference,1,0,10m,DJI Mini 4 Pro,DJI Neo 2,14
+LODO-cross-sensor,logreg,array,reference,1,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,152
+LODO-cross-sensor,logreg,array,reference,1,0,pooled,DJI Flip,DJI Flip,522
+LODO-cross-sensor,logreg,array,reference,1,0,pooled,DJI Flip,DJI Neo 2,5
+LODO-cross-sensor,logreg,array,reference,1,0,pooled,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,logreg,array,reference,1,0,pooled,DJI Neo 2,DJI Flip,6
+LODO-cross-sensor,logreg,array,reference,1,0,pooled,DJI Neo 2,DJI Neo 2,482
+LODO-cross-sensor,logreg,array,reference,1,0,pooled,DJI Neo 2,DJI Mini 4 Pro,4
+LODO-cross-sensor,logreg,array,reference,1,0,pooled,DJI Mini 4 Pro,DJI Flip,4
+LODO-cross-sensor,logreg,array,reference,1,0,pooled,DJI Mini 4 Pro,DJI Neo 2,28
+LODO-cross-sensor,logreg,array,reference,1,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,477
+LODO-cross-slot,logreg,array,array,0,1,2m,DJI Flip,DJI Flip,182
+LODO-cross-slot,logreg,array,array,0,1,2m,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,logreg,array,array,0,1,2m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,logreg,array,array,0,1,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,logreg,array,array,0,1,2m,DJI Neo 2,DJI Neo 2,168
+LODO-cross-slot,logreg,array,array,0,1,2m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO-cross-slot,logreg,array,array,0,1,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,logreg,array,array,0,1,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,0,1,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-slot,logreg,array,array,0,1,5m,DJI Flip,DJI Flip,172
+LODO-cross-slot,logreg,array,array,0,1,5m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,0,1,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,logreg,array,array,0,1,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,logreg,array,array,0,1,5m,DJI Neo 2,DJI Neo 2,162
+LODO-cross-slot,logreg,array,array,0,1,5m,DJI Neo 2,DJI Mini 4 Pro,4
+LODO-cross-slot,logreg,array,array,0,1,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,logreg,array,array,0,1,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,0,1,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO-cross-slot,logreg,array,array,0,1,10m,DJI Flip,DJI Flip,170
+LODO-cross-slot,logreg,array,array,0,1,10m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,0,1,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,logreg,array,array,0,1,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,logreg,array,array,0,1,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-slot,logreg,array,array,0,1,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,logreg,array,array,0,1,10m,DJI Mini 4 Pro,DJI Flip,1
+LODO-cross-slot,logreg,array,array,0,1,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,0,1,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,168
+LODO-cross-slot,logreg,array,array,0,1,pooled,DJI Flip,DJI Flip,524
+LODO-cross-slot,logreg,array,array,0,1,pooled,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,logreg,array,array,0,1,pooled,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,logreg,array,array,0,1,pooled,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,logreg,array,array,0,1,pooled,DJI Neo 2,DJI Neo 2,502
+LODO-cross-slot,logreg,array,array,0,1,pooled,DJI Neo 2,DJI Mini 4 Pro,6
+LODO-cross-slot,logreg,array,array,0,1,pooled,DJI Mini 4 Pro,DJI Flip,1
+LODO-cross-slot,logreg,array,array,0,1,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,0,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,497
+LODO-cross-slot,logreg,array,array,1,0,2m,DJI Flip,DJI Flip,181
+LODO-cross-slot,logreg,array,array,1,0,2m,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,logreg,array,array,1,0,2m,DJI Flip,DJI Mini 4 Pro,1
+LODO-cross-slot,logreg,array,array,1,0,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,logreg,array,array,1,0,2m,DJI Neo 2,DJI Neo 2,170
+LODO-cross-slot,logreg,array,array,1,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,logreg,array,array,1,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,logreg,array,array,1,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,1,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-slot,logreg,array,array,1,0,5m,DJI Flip,DJI Flip,172
+LODO-cross-slot,logreg,array,array,1,0,5m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,1,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,logreg,array,array,1,0,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,logreg,array,array,1,0,5m,DJI Neo 2,DJI Neo 2,165
+LODO-cross-slot,logreg,array,array,1,0,5m,DJI Neo 2,DJI Mini 4 Pro,1
+LODO-cross-slot,logreg,array,array,1,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,logreg,array,array,1,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,1,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO-cross-slot,logreg,array,array,1,0,10m,DJI Flip,DJI Flip,170
+LODO-cross-slot,logreg,array,array,1,0,10m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,1,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,logreg,array,array,1,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,logreg,array,array,1,0,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-slot,logreg,array,array,1,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,logreg,array,array,1,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,logreg,array,array,1,0,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,1,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO-cross-slot,logreg,array,array,1,0,pooled,DJI Flip,DJI Flip,523
+LODO-cross-slot,logreg,array,array,1,0,pooled,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,logreg,array,array,1,0,pooled,DJI Flip,DJI Mini 4 Pro,1
+LODO-cross-slot,logreg,array,array,1,0,pooled,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,logreg,array,array,1,0,pooled,DJI Neo 2,DJI Neo 2,507
+LODO-cross-slot,logreg,array,array,1,0,pooled,DJI Neo 2,DJI Mini 4 Pro,1
+LODO-cross-slot,logreg,array,array,1,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,logreg,array,array,1,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,logreg,array,array,1,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+random,rf,reference,reference,0,0,pooled,DJI Flip,DJI Flip,523
+random,rf,reference,reference,0,0,pooled,DJI Flip,DJI Neo 2,1
+random,rf,reference,reference,0,0,pooled,DJI Flip,DJI Mini 4 Pro,3
+random,rf,reference,reference,0,0,pooled,DJI Neo 2,DJI Flip,2
+random,rf,reference,reference,0,0,pooled,DJI Neo 2,DJI Neo 2,487
+random,rf,reference,reference,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,3
+random,rf,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+random,rf,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+random,rf,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,509
+random,rf,array,array,0,0,pooled,DJI Flip,DJI Flip,523
+random,rf,array,array,0,0,pooled,DJI Flip,DJI Neo 2,1
+random,rf,array,array,0,0,pooled,DJI Flip,DJI Mini 4 Pro,1
+random,rf,array,array,0,0,pooled,DJI Neo 2,DJI Flip,0
+random,rf,array,array,0,0,pooled,DJI Neo 2,DJI Neo 2,508
+random,rf,array,array,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+random,rf,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+random,rf,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+random,rf,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+random,rf,array,array,1,1,pooled,DJI Flip,DJI Flip,523
+random,rf,array,array,1,1,pooled,DJI Flip,DJI Neo 2,1
+random,rf,array,array,1,1,pooled,DJI Flip,DJI Mini 4 Pro,1
+random,rf,array,array,1,1,pooled,DJI Neo 2,DJI Flip,0
+random,rf,array,array,1,1,pooled,DJI Neo 2,DJI Neo 2,508
+random,rf,array,array,1,1,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+random,rf,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Flip,0
+random,rf,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+random,rf,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+LODO,rf,reference,reference,0,0,2m,DJI Flip,DJI Flip,179
+LODO,rf,reference,reference,0,0,2m,DJI Flip,DJI Neo 2,1
+LODO,rf,reference,reference,0,0,2m,DJI Flip,DJI Mini 4 Pro,3
+LODO,rf,reference,reference,0,0,2m,DJI Neo 2,DJI Flip,0
+LODO,rf,reference,reference,0,0,2m,DJI Neo 2,DJI Neo 2,165
+LODO,rf,reference,reference,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,4
+LODO,rf,reference,reference,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,reference,reference,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,reference,reference,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO,rf,reference,reference,0,0,5m,DJI Flip,DJI Flip,174
+LODO,rf,reference,reference,0,0,5m,DJI Flip,DJI Neo 2,0
+LODO,rf,reference,reference,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO,rf,reference,reference,0,0,5m,DJI Neo 2,DJI Flip,1
+LODO,rf,reference,reference,0,0,5m,DJI Neo 2,DJI Neo 2,158
+LODO,rf,reference,reference,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,3
+LODO,rf,reference,reference,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,reference,reference,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,reference,reference,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO,rf,reference,reference,0,0,10m,DJI Flip,DJI Flip,170
+LODO,rf,reference,reference,0,0,10m,DJI Flip,DJI Neo 2,0
+LODO,rf,reference,reference,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO,rf,reference,reference,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO,rf,reference,reference,0,0,10m,DJI Neo 2,DJI Neo 2,156
+LODO,rf,reference,reference,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,5
+LODO,rf,reference,reference,0,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,reference,reference,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,reference,reference,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO,rf,reference,reference,0,0,pooled,DJI Flip,DJI Flip,523
+LODO,rf,reference,reference,0,0,pooled,DJI Flip,DJI Neo 2,1
+LODO,rf,reference,reference,0,0,pooled,DJI Flip,DJI Mini 4 Pro,3
+LODO,rf,reference,reference,0,0,pooled,DJI Neo 2,DJI Flip,1
+LODO,rf,reference,reference,0,0,pooled,DJI Neo 2,DJI Neo 2,479
+LODO,rf,reference,reference,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,12
+LODO,rf,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,509
+LODO,rf,array,array,0,0,2m,DJI Flip,DJI Flip,180
+LODO,rf,array,array,0,0,2m,DJI Flip,DJI Neo 2,0
+LODO,rf,array,array,0,0,2m,DJI Flip,DJI Mini 4 Pro,3
+LODO,rf,array,array,0,0,2m,DJI Neo 2,DJI Flip,0
+LODO,rf,array,array,0,0,2m,DJI Neo 2,DJI Neo 2,170
+LODO,rf,array,array,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,rf,array,array,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,array,array,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,array,array,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO,rf,array,array,0,0,5m,DJI Flip,DJI Flip,172
+LODO,rf,array,array,0,0,5m,DJI Flip,DJI Neo 2,0
+LODO,rf,array,array,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO,rf,array,array,0,0,5m,DJI Neo 2,DJI Flip,0
+LODO,rf,array,array,0,0,5m,DJI Neo 2,DJI Neo 2,166
+LODO,rf,array,array,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,rf,array,array,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,array,array,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,array,array,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO,rf,array,array,0,0,10m,DJI Flip,DJI Flip,170
+LODO,rf,array,array,0,0,10m,DJI Flip,DJI Neo 2,0
+LODO,rf,array,array,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO,rf,array,array,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO,rf,array,array,0,0,10m,DJI Neo 2,DJI Neo 2,172
+LODO,rf,array,array,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,rf,array,array,0,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,array,array,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,array,array,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO,rf,array,array,0,0,pooled,DJI Flip,DJI Flip,522
+LODO,rf,array,array,0,0,pooled,DJI Flip,DJI Neo 2,0
+LODO,rf,array,array,0,0,pooled,DJI Flip,DJI Mini 4 Pro,3
+LODO,rf,array,array,0,0,pooled,DJI Neo 2,DJI Flip,0
+LODO,rf,array,array,0,0,pooled,DJI Neo 2,DJI Neo 2,508
+LODO,rf,array,array,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,rf,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+LODO,rf,array,array,1,1,2m,DJI Flip,DJI Flip,181
+LODO,rf,array,array,1,1,2m,DJI Flip,DJI Neo 2,0
+LODO,rf,array,array,1,1,2m,DJI Flip,DJI Mini 4 Pro,2
+LODO,rf,array,array,1,1,2m,DJI Neo 2,DJI Flip,0
+LODO,rf,array,array,1,1,2m,DJI Neo 2,DJI Neo 2,170
+LODO,rf,array,array,1,1,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,rf,array,array,1,1,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,array,array,1,1,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,array,array,1,1,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO,rf,array,array,1,1,5m,DJI Flip,DJI Flip,172
+LODO,rf,array,array,1,1,5m,DJI Flip,DJI Neo 2,0
+LODO,rf,array,array,1,1,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO,rf,array,array,1,1,5m,DJI Neo 2,DJI Flip,0
+LODO,rf,array,array,1,1,5m,DJI Neo 2,DJI Neo 2,166
+LODO,rf,array,array,1,1,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,rf,array,array,1,1,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,array,array,1,1,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,array,array,1,1,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO,rf,array,array,1,1,10m,DJI Flip,DJI Flip,170
+LODO,rf,array,array,1,1,10m,DJI Flip,DJI Neo 2,0
+LODO,rf,array,array,1,1,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO,rf,array,array,1,1,10m,DJI Neo 2,DJI Flip,0
+LODO,rf,array,array,1,1,10m,DJI Neo 2,DJI Neo 2,172
+LODO,rf,array,array,1,1,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,rf,array,array,1,1,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,array,array,1,1,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,array,array,1,1,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO,rf,array,array,1,1,pooled,DJI Flip,DJI Flip,523
+LODO,rf,array,array,1,1,pooled,DJI Flip,DJI Neo 2,0
+LODO,rf,array,array,1,1,pooled,DJI Flip,DJI Mini 4 Pro,2
+LODO,rf,array,array,1,1,pooled,DJI Neo 2,DJI Flip,0
+LODO,rf,array,array,1,1,pooled,DJI Neo 2,DJI Neo 2,508
+LODO,rf,array,array,1,1,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,rf,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO,rf,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,rf,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+LODO-cross-sensor,rf,reference,array,0,0,2m,DJI Flip,DJI Flip,126
+LODO-cross-sensor,rf,reference,array,0,0,2m,DJI Flip,DJI Neo 2,49
+LODO-cross-sensor,rf,reference,array,0,0,2m,DJI Flip,DJI Mini 4 Pro,8
+LODO-cross-sensor,rf,reference,array,0,0,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,0,2m,DJI Neo 2,DJI Neo 2,166
+LODO-cross-sensor,rf,reference,array,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,4
+LODO-cross-sensor,rf,reference,array,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,rf,reference,array,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-sensor,rf,reference,array,0,0,5m,DJI Flip,DJI Flip,121
+LODO-cross-sensor,rf,reference,array,0,0,5m,DJI Flip,DJI Neo 2,51
+LODO-cross-sensor,rf,reference,array,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,reference,array,0,0,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,0,5m,DJI Neo 2,DJI Neo 2,160
+LODO-cross-sensor,rf,reference,array,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,6
+LODO-cross-sensor,rf,reference,array,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,6
+LODO-cross-sensor,rf,reference,array,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,153
+LODO-cross-sensor,rf,reference,array,0,0,10m,DJI Flip,DJI Flip,132
+LODO-cross-sensor,rf,reference,array,0,0,10m,DJI Flip,DJI Neo 2,38
+LODO-cross-sensor,rf,reference,array,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,reference,array,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,0,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-sensor,rf,reference,array,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,reference,array,0,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,1
+LODO-cross-sensor,rf,reference,array,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,168
+LODO-cross-sensor,rf,reference,array,0,0,pooled,DJI Flip,DJI Flip,379
+LODO-cross-sensor,rf,reference,array,0,0,pooled,DJI Flip,DJI Neo 2,138
+LODO-cross-sensor,rf,reference,array,0,0,pooled,DJI Flip,DJI Mini 4 Pro,8
+LODO-cross-sensor,rf,reference,array,0,0,pooled,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,0,pooled,DJI Neo 2,DJI Neo 2,498
+LODO-cross-sensor,rf,reference,array,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,10
+LODO-cross-sensor,rf,reference,array,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,7
+LODO-cross-sensor,rf,reference,array,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,491
+LODO-cross-sensor,rf,array,reference,0,0,2m,DJI Flip,DJI Flip,113
+LODO-cross-sensor,rf,array,reference,0,0,2m,DJI Flip,DJI Neo 2,70
+LODO-cross-sensor,rf,array,reference,0,0,2m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,0,0,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,array,reference,0,0,2m,DJI Neo 2,DJI Neo 2,169
+LODO-cross-sensor,rf,array,reference,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,array,reference,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,112
+LODO-cross-sensor,rf,array,reference,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,58
+LODO-cross-sensor,rf,array,reference,0,0,5m,DJI Flip,DJI Flip,167
+LODO-cross-sensor,rf,array,reference,0,0,5m,DJI Flip,DJI Neo 2,7
+LODO-cross-sensor,rf,array,reference,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,0,0,5m,DJI Neo 2,DJI Flip,1
+LODO-cross-sensor,rf,array,reference,0,0,5m,DJI Neo 2,DJI Neo 2,161
+LODO-cross-sensor,rf,array,reference,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,0,0,5m,DJI Mini 4 Pro,DJI Flip,1
+LODO-cross-sensor,rf,array,reference,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,38
+LODO-cross-sensor,rf,array,reference,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,131
+LODO-cross-sensor,rf,array,reference,0,0,10m,DJI Flip,DJI Flip,166
+LODO-cross-sensor,rf,array,reference,0,0,10m,DJI Flip,DJI Neo 2,4
+LODO-cross-sensor,rf,array,reference,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,array,reference,0,0,10m,DJI Neo 2,DJI Neo 2,155
+LODO-cross-sensor,rf,array,reference,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,6
+LODO-cross-sensor,rf,array,reference,0,0,10m,DJI Mini 4 Pro,DJI Flip,1
+LODO-cross-sensor,rf,array,reference,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,102
+LODO-cross-sensor,rf,array,reference,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,66
+LODO-cross-sensor,rf,array,reference,0,0,pooled,DJI Flip,DJI Flip,446
+LODO-cross-sensor,rf,array,reference,0,0,pooled,DJI Flip,DJI Neo 2,81
+LODO-cross-sensor,rf,array,reference,0,0,pooled,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,0,0,pooled,DJI Neo 2,DJI Flip,1
+LODO-cross-sensor,rf,array,reference,0,0,pooled,DJI Neo 2,DJI Neo 2,485
+LODO-cross-sensor,rf,array,reference,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,6
+LODO-cross-sensor,rf,array,reference,0,0,pooled,DJI Mini 4 Pro,DJI Flip,2
+LODO-cross-sensor,rf,array,reference,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,252
+LODO-cross-sensor,rf,array,reference,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,255
+LODO-cross-sensor,rf,reference,array,0,1,2m,DJI Flip,DJI Flip,72
+LODO-cross-sensor,rf,reference,array,0,1,2m,DJI Flip,DJI Neo 2,110
+LODO-cross-sensor,rf,reference,array,0,1,2m,DJI Flip,DJI Mini 4 Pro,1
+LODO-cross-sensor,rf,reference,array,0,1,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,1,2m,DJI Neo 2,DJI Neo 2,164
+LODO-cross-sensor,rf,reference,array,0,1,2m,DJI Neo 2,DJI Mini 4 Pro,6
+LODO-cross-sensor,rf,reference,array,0,1,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,1,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,rf,reference,array,0,1,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-sensor,rf,reference,array,0,1,5m,DJI Flip,DJI Flip,117
+LODO-cross-sensor,rf,reference,array,0,1,5m,DJI Flip,DJI Neo 2,55
+LODO-cross-sensor,rf,reference,array,0,1,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,reference,array,0,1,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,1,5m,DJI Neo 2,DJI Neo 2,160
+LODO-cross-sensor,rf,reference,array,0,1,5m,DJI Neo 2,DJI Mini 4 Pro,6
+LODO-cross-sensor,rf,reference,array,0,1,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,1,5m,DJI Mini 4 Pro,DJI Neo 2,6
+LODO-cross-sensor,rf,reference,array,0,1,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,153
+LODO-cross-sensor,rf,reference,array,0,1,10m,DJI Flip,DJI Flip,127
+LODO-cross-sensor,rf,reference,array,0,1,10m,DJI Flip,DJI Neo 2,43
+LODO-cross-sensor,rf,reference,array,0,1,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,reference,array,0,1,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,1,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-sensor,rf,reference,array,0,1,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,reference,array,0,1,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,1,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,rf,reference,array,0,1,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO-cross-sensor,rf,reference,array,0,1,pooled,DJI Flip,DJI Flip,316
+LODO-cross-sensor,rf,reference,array,0,1,pooled,DJI Flip,DJI Neo 2,208
+LODO-cross-sensor,rf,reference,array,0,1,pooled,DJI Flip,DJI Mini 4 Pro,1
+LODO-cross-sensor,rf,reference,array,0,1,pooled,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,1,pooled,DJI Neo 2,DJI Neo 2,496
+LODO-cross-sensor,rf,reference,array,0,1,pooled,DJI Neo 2,DJI Mini 4 Pro,12
+LODO-cross-sensor,rf,reference,array,0,1,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,reference,array,0,1,pooled,DJI Mini 4 Pro,DJI Neo 2,6
+LODO-cross-sensor,rf,reference,array,0,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,492
+LODO-cross-sensor,rf,array,reference,1,0,2m,DJI Flip,DJI Flip,114
+LODO-cross-sensor,rf,array,reference,1,0,2m,DJI Flip,DJI Neo 2,69
+LODO-cross-sensor,rf,array,reference,1,0,2m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,1,0,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,array,reference,1,0,2m,DJI Neo 2,DJI Neo 2,169
+LODO-cross-sensor,rf,array,reference,1,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,1,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,rf,array,reference,1,0,2m,DJI Mini 4 Pro,DJI Neo 2,110
+LODO-cross-sensor,rf,array,reference,1,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,60
+LODO-cross-sensor,rf,array,reference,1,0,5m,DJI Flip,DJI Flip,174
+LODO-cross-sensor,rf,array,reference,1,0,5m,DJI Flip,DJI Neo 2,0
+LODO-cross-sensor,rf,array,reference,1,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,1,0,5m,DJI Neo 2,DJI Flip,1
+LODO-cross-sensor,rf,array,reference,1,0,5m,DJI Neo 2,DJI Neo 2,161
+LODO-cross-sensor,rf,array,reference,1,0,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,1,0,5m,DJI Mini 4 Pro,DJI Flip,1
+LODO-cross-sensor,rf,array,reference,1,0,5m,DJI Mini 4 Pro,DJI Neo 2,45
+LODO-cross-sensor,rf,array,reference,1,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,124
+LODO-cross-sensor,rf,array,reference,1,0,10m,DJI Flip,DJI Flip,167
+LODO-cross-sensor,rf,array,reference,1,0,10m,DJI Flip,DJI Neo 2,3
+LODO-cross-sensor,rf,array,reference,1,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,1,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,rf,array,reference,1,0,10m,DJI Neo 2,DJI Neo 2,154
+LODO-cross-sensor,rf,array,reference,1,0,10m,DJI Neo 2,DJI Mini 4 Pro,7
+LODO-cross-sensor,rf,array,reference,1,0,10m,DJI Mini 4 Pro,DJI Flip,1
+LODO-cross-sensor,rf,array,reference,1,0,10m,DJI Mini 4 Pro,DJI Neo 2,102
+LODO-cross-sensor,rf,array,reference,1,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,66
+LODO-cross-sensor,rf,array,reference,1,0,pooled,DJI Flip,DJI Flip,455
+LODO-cross-sensor,rf,array,reference,1,0,pooled,DJI Flip,DJI Neo 2,72
+LODO-cross-sensor,rf,array,reference,1,0,pooled,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,rf,array,reference,1,0,pooled,DJI Neo 2,DJI Flip,1
+LODO-cross-sensor,rf,array,reference,1,0,pooled,DJI Neo 2,DJI Neo 2,484
+LODO-cross-sensor,rf,array,reference,1,0,pooled,DJI Neo 2,DJI Mini 4 Pro,7
+LODO-cross-sensor,rf,array,reference,1,0,pooled,DJI Mini 4 Pro,DJI Flip,2
+LODO-cross-sensor,rf,array,reference,1,0,pooled,DJI Mini 4 Pro,DJI Neo 2,257
+LODO-cross-sensor,rf,array,reference,1,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,250
+LODO-cross-slot,rf,array,array,0,1,2m,DJI Flip,DJI Flip,180
+LODO-cross-slot,rf,array,array,0,1,2m,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,rf,array,array,0,1,2m,DJI Flip,DJI Mini 4 Pro,2
+LODO-cross-slot,rf,array,array,0,1,2m,DJI Neo 2,DJI Flip,2
+LODO-cross-slot,rf,array,array,0,1,2m,DJI Neo 2,DJI Neo 2,168
+LODO-cross-slot,rf,array,array,0,1,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,0,1,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,rf,array,array,0,1,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,0,1,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-slot,rf,array,array,0,1,5m,DJI Flip,DJI Flip,172
+LODO-cross-slot,rf,array,array,0,1,5m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,0,1,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,0,1,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,rf,array,array,0,1,5m,DJI Neo 2,DJI Neo 2,166
+LODO-cross-slot,rf,array,array,0,1,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,0,1,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,rf,array,array,0,1,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,0,1,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO-cross-slot,rf,array,array,0,1,10m,DJI Flip,DJI Flip,170
+LODO-cross-slot,rf,array,array,0,1,10m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,0,1,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,0,1,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,rf,array,array,0,1,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-slot,rf,array,array,0,1,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,0,1,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,rf,array,array,0,1,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,0,1,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO-cross-slot,rf,array,array,0,1,pooled,DJI Flip,DJI Flip,522
+LODO-cross-slot,rf,array,array,0,1,pooled,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,rf,array,array,0,1,pooled,DJI Flip,DJI Mini 4 Pro,2
+LODO-cross-slot,rf,array,array,0,1,pooled,DJI Neo 2,DJI Flip,2
+LODO-cross-slot,rf,array,array,0,1,pooled,DJI Neo 2,DJI Neo 2,506
+LODO-cross-slot,rf,array,array,0,1,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,0,1,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,rf,array,array,0,1,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,0,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+LODO-cross-slot,rf,array,array,1,0,2m,DJI Flip,DJI Flip,181
+LODO-cross-slot,rf,array,array,1,0,2m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,1,0,2m,DJI Flip,DJI Mini 4 Pro,2
+LODO-cross-slot,rf,array,array,1,0,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,rf,array,array,1,0,2m,DJI Neo 2,DJI Neo 2,170
+LODO-cross-slot,rf,array,array,1,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,1,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,rf,array,array,1,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,1,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-slot,rf,array,array,1,0,5m,DJI Flip,DJI Flip,172
+LODO-cross-slot,rf,array,array,1,0,5m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,1,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,1,0,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,rf,array,array,1,0,5m,DJI Neo 2,DJI Neo 2,166
+LODO-cross-slot,rf,array,array,1,0,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,1,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,rf,array,array,1,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,1,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO-cross-slot,rf,array,array,1,0,10m,DJI Flip,DJI Flip,170
+LODO-cross-slot,rf,array,array,1,0,10m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,1,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,1,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,rf,array,array,1,0,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-slot,rf,array,array,1,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,1,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,rf,array,array,1,0,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,1,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO-cross-slot,rf,array,array,1,0,pooled,DJI Flip,DJI Flip,523
+LODO-cross-slot,rf,array,array,1,0,pooled,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,1,0,pooled,DJI Flip,DJI Mini 4 Pro,2
+LODO-cross-slot,rf,array,array,1,0,pooled,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,rf,array,array,1,0,pooled,DJI Neo 2,DJI Neo 2,508
+LODO-cross-slot,rf,array,array,1,0,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,rf,array,array,1,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,rf,array,array,1,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,rf,array,array,1,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+random,hgb,reference,reference,0,0,pooled,DJI Flip,DJI Flip,524
+random,hgb,reference,reference,0,0,pooled,DJI Flip,DJI Neo 2,1
+random,hgb,reference,reference,0,0,pooled,DJI Flip,DJI Mini 4 Pro,2
+random,hgb,reference,reference,0,0,pooled,DJI Neo 2,DJI Flip,1
+random,hgb,reference,reference,0,0,pooled,DJI Neo 2,DJI Neo 2,491
+random,hgb,reference,reference,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+random,hgb,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+random,hgb,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,1
+random,hgb,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,508
+random,hgb,array,array,0,0,pooled,DJI Flip,DJI Flip,523
+random,hgb,array,array,0,0,pooled,DJI Flip,DJI Neo 2,1
+random,hgb,array,array,0,0,pooled,DJI Flip,DJI Mini 4 Pro,1
+random,hgb,array,array,0,0,pooled,DJI Neo 2,DJI Flip,0
+random,hgb,array,array,0,0,pooled,DJI Neo 2,DJI Neo 2,508
+random,hgb,array,array,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+random,hgb,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+random,hgb,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+random,hgb,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+random,hgb,array,array,1,1,pooled,DJI Flip,DJI Flip,523
+random,hgb,array,array,1,1,pooled,DJI Flip,DJI Neo 2,1
+random,hgb,array,array,1,1,pooled,DJI Flip,DJI Mini 4 Pro,1
+random,hgb,array,array,1,1,pooled,DJI Neo 2,DJI Flip,0
+random,hgb,array,array,1,1,pooled,DJI Neo 2,DJI Neo 2,508
+random,hgb,array,array,1,1,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+random,hgb,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Flip,0
+random,hgb,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+random,hgb,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,498
+LODO,hgb,reference,reference,0,0,2m,DJI Flip,DJI Flip,180
+LODO,hgb,reference,reference,0,0,2m,DJI Flip,DJI Neo 2,0
+LODO,hgb,reference,reference,0,0,2m,DJI Flip,DJI Mini 4 Pro,3
+LODO,hgb,reference,reference,0,0,2m,DJI Neo 2,DJI Flip,0
+LODO,hgb,reference,reference,0,0,2m,DJI Neo 2,DJI Neo 2,168
+LODO,hgb,reference,reference,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,1
+LODO,hgb,reference,reference,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO,hgb,reference,reference,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,1
+LODO,hgb,reference,reference,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO,hgb,reference,reference,0,0,5m,DJI Flip,DJI Flip,174
+LODO,hgb,reference,reference,0,0,5m,DJI Flip,DJI Neo 2,0
+LODO,hgb,reference,reference,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO,hgb,reference,reference,0,0,5m,DJI Neo 2,DJI Flip,1
+LODO,hgb,reference,reference,0,0,5m,DJI Neo 2,DJI Neo 2,159
+LODO,hgb,reference,reference,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO,hgb,reference,reference,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO,hgb,reference,reference,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,hgb,reference,reference,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO,hgb,reference,reference,0,0,10m,DJI Flip,DJI Flip,170
+LODO,hgb,reference,reference,0,0,10m,DJI Flip,DJI Neo 2,0
+LODO,hgb,reference,reference,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO,hgb,reference,reference,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO,hgb,reference,reference,0,0,10m,DJI Neo 2,DJI Neo 2,161
+LODO,hgb,reference,reference,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,hgb,reference,reference,0,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO,hgb,reference,reference,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,1
+LODO,hgb,reference,reference,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,168
+LODO,hgb,reference,reference,0,0,pooled,DJI Flip,DJI Flip,524
+LODO,hgb,reference,reference,0,0,pooled,DJI Flip,DJI Neo 2,0
+LODO,hgb,reference,reference,0,0,pooled,DJI Flip,DJI Mini 4 Pro,3
+LODO,hgb,reference,reference,0,0,pooled,DJI Neo 2,DJI Flip,1
+LODO,hgb,reference,reference,0,0,pooled,DJI Neo 2,DJI Neo 2,488
+LODO,hgb,reference,reference,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,3
+LODO,hgb,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO,hgb,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,2
+LODO,hgb,reference,reference,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,507
+LODO,hgb,array,array,0,0,2m,DJI Flip,DJI Flip,180
+LODO,hgb,array,array,0,0,2m,DJI Flip,DJI Neo 2,1
+LODO,hgb,array,array,0,0,2m,DJI Flip,DJI Mini 4 Pro,2
+LODO,hgb,array,array,0,0,2m,DJI Neo 2,DJI Flip,3
+LODO,hgb,array,array,0,0,2m,DJI Neo 2,DJI Neo 2,167
+LODO,hgb,array,array,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,hgb,array,array,0,0,2m,DJI Mini 4 Pro,DJI Flip,4
+LODO,hgb,array,array,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,hgb,array,array,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,166
+LODO,hgb,array,array,0,0,5m,DJI Flip,DJI Flip,172
+LODO,hgb,array,array,0,0,5m,DJI Flip,DJI Neo 2,0
+LODO,hgb,array,array,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO,hgb,array,array,0,0,5m,DJI Neo 2,DJI Flip,0
+LODO,hgb,array,array,0,0,5m,DJI Neo 2,DJI Neo 2,166
+LODO,hgb,array,array,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,hgb,array,array,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO,hgb,array,array,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,hgb,array,array,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO,hgb,array,array,0,0,10m,DJI Flip,DJI Flip,170
+LODO,hgb,array,array,0,0,10m,DJI Flip,DJI Neo 2,0
+LODO,hgb,array,array,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO,hgb,array,array,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO,hgb,array,array,0,0,10m,DJI Neo 2,DJI Neo 2,172
+LODO,hgb,array,array,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,hgb,array,array,0,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO,hgb,array,array,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,1
+LODO,hgb,array,array,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,168
+LODO,hgb,array,array,0,0,pooled,DJI Flip,DJI Flip,522
+LODO,hgb,array,array,0,0,pooled,DJI Flip,DJI Neo 2,1
+LODO,hgb,array,array,0,0,pooled,DJI Flip,DJI Mini 4 Pro,2
+LODO,hgb,array,array,0,0,pooled,DJI Neo 2,DJI Flip,3
+LODO,hgb,array,array,0,0,pooled,DJI Neo 2,DJI Neo 2,505
+LODO,hgb,array,array,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,hgb,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Flip,4
+LODO,hgb,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,1
+LODO,hgb,array,array,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,493
+LODO,hgb,array,array,1,1,2m,DJI Flip,DJI Flip,181
+LODO,hgb,array,array,1,1,2m,DJI Flip,DJI Neo 2,1
+LODO,hgb,array,array,1,1,2m,DJI Flip,DJI Mini 4 Pro,1
+LODO,hgb,array,array,1,1,2m,DJI Neo 2,DJI Flip,0
+LODO,hgb,array,array,1,1,2m,DJI Neo 2,DJI Neo 2,170
+LODO,hgb,array,array,1,1,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,hgb,array,array,1,1,2m,DJI Mini 4 Pro,DJI Flip,3
+LODO,hgb,array,array,1,1,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,hgb,array,array,1,1,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,167
+LODO,hgb,array,array,1,1,5m,DJI Flip,DJI Flip,172
+LODO,hgb,array,array,1,1,5m,DJI Flip,DJI Neo 2,0
+LODO,hgb,array,array,1,1,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO,hgb,array,array,1,1,5m,DJI Neo 2,DJI Flip,0
+LODO,hgb,array,array,1,1,5m,DJI Neo 2,DJI Neo 2,166
+LODO,hgb,array,array,1,1,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,hgb,array,array,1,1,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO,hgb,array,array,1,1,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,hgb,array,array,1,1,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO,hgb,array,array,1,1,10m,DJI Flip,DJI Flip,170
+LODO,hgb,array,array,1,1,10m,DJI Flip,DJI Neo 2,0
+LODO,hgb,array,array,1,1,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO,hgb,array,array,1,1,10m,DJI Neo 2,DJI Flip,0
+LODO,hgb,array,array,1,1,10m,DJI Neo 2,DJI Neo 2,172
+LODO,hgb,array,array,1,1,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,hgb,array,array,1,1,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO,hgb,array,array,1,1,10m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,hgb,array,array,1,1,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,169
+LODO,hgb,array,array,1,1,pooled,DJI Flip,DJI Flip,523
+LODO,hgb,array,array,1,1,pooled,DJI Flip,DJI Neo 2,1
+LODO,hgb,array,array,1,1,pooled,DJI Flip,DJI Mini 4 Pro,1
+LODO,hgb,array,array,1,1,pooled,DJI Neo 2,DJI Flip,0
+LODO,hgb,array,array,1,1,pooled,DJI Neo 2,DJI Neo 2,508
+LODO,hgb,array,array,1,1,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+LODO,hgb,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Flip,3
+LODO,hgb,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Neo 2,0
+LODO,hgb,array,array,1,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,495
+LODO-cross-sensor,hgb,reference,array,0,0,2m,DJI Flip,DJI Flip,154
+LODO-cross-sensor,hgb,reference,array,0,0,2m,DJI Flip,DJI Neo 2,15
+LODO-cross-sensor,hgb,reference,array,0,0,2m,DJI Flip,DJI Mini 4 Pro,14
+LODO-cross-sensor,hgb,reference,array,0,0,2m,DJI Neo 2,DJI Flip,1
+LODO-cross-sensor,hgb,reference,array,0,0,2m,DJI Neo 2,DJI Neo 2,168
+LODO-cross-sensor,hgb,reference,array,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,1
+LODO-cross-sensor,hgb,reference,array,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,hgb,reference,array,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-sensor,hgb,reference,array,0,0,5m,DJI Flip,DJI Flip,162
+LODO-cross-sensor,hgb,reference,array,0,0,5m,DJI Flip,DJI Neo 2,10
+LODO-cross-sensor,hgb,reference,array,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,reference,array,0,0,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,0,5m,DJI Neo 2,DJI Neo 2,162
+LODO-cross-sensor,hgb,reference,array,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,4
+LODO-cross-sensor,hgb,reference,array,0,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,13
+LODO-cross-sensor,hgb,reference,array,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,146
+LODO-cross-sensor,hgb,reference,array,0,0,10m,DJI Flip,DJI Flip,132
+LODO-cross-sensor,hgb,reference,array,0,0,10m,DJI Flip,DJI Neo 2,38
+LODO-cross-sensor,hgb,reference,array,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,reference,array,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,0,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-sensor,hgb,reference,array,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,reference,array,0,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,19
+LODO-cross-sensor,hgb,reference,array,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,150
+LODO-cross-sensor,hgb,reference,array,0,0,pooled,DJI Flip,DJI Flip,448
+LODO-cross-sensor,hgb,reference,array,0,0,pooled,DJI Flip,DJI Neo 2,63
+LODO-cross-sensor,hgb,reference,array,0,0,pooled,DJI Flip,DJI Mini 4 Pro,14
+LODO-cross-sensor,hgb,reference,array,0,0,pooled,DJI Neo 2,DJI Flip,1
+LODO-cross-sensor,hgb,reference,array,0,0,pooled,DJI Neo 2,DJI Neo 2,502
+LODO-cross-sensor,hgb,reference,array,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,5
+LODO-cross-sensor,hgb,reference,array,0,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,32
+LODO-cross-sensor,hgb,reference,array,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,466
+LODO-cross-sensor,hgb,array,reference,0,0,2m,DJI Flip,DJI Flip,84
+LODO-cross-sensor,hgb,array,reference,0,0,2m,DJI Flip,DJI Neo 2,99
+LODO-cross-sensor,hgb,array,reference,0,0,2m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,0,0,2m,DJI Neo 2,DJI Flip,1
+LODO-cross-sensor,hgb,array,reference,0,0,2m,DJI Neo 2,DJI Neo 2,168
+LODO-cross-sensor,hgb,array,reference,0,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,0,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,array,reference,0,0,2m,DJI Mini 4 Pro,DJI Neo 2,56
+LODO-cross-sensor,hgb,array,reference,0,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,114
+LODO-cross-sensor,hgb,array,reference,0,0,5m,DJI Flip,DJI Flip,125
+LODO-cross-sensor,hgb,array,reference,0,0,5m,DJI Flip,DJI Neo 2,49
+LODO-cross-sensor,hgb,array,reference,0,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,0,0,5m,DJI Neo 2,DJI Flip,1
+LODO-cross-sensor,hgb,array,reference,0,0,5m,DJI Neo 2,DJI Neo 2,160
+LODO-cross-sensor,hgb,array,reference,0,0,5m,DJI Neo 2,DJI Mini 4 Pro,1
+LODO-cross-sensor,hgb,array,reference,0,0,5m,DJI Mini 4 Pro,DJI Flip,1
+LODO-cross-sensor,hgb,array,reference,0,0,5m,DJI Mini 4 Pro,DJI Neo 2,4
+LODO-cross-sensor,hgb,array,reference,0,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,165
+LODO-cross-sensor,hgb,array,reference,0,0,10m,DJI Flip,DJI Flip,156
+LODO-cross-sensor,hgb,array,reference,0,0,10m,DJI Flip,DJI Neo 2,14
+LODO-cross-sensor,hgb,array,reference,0,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,0,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,hgb,array,reference,0,0,10m,DJI Neo 2,DJI Neo 2,161
+LODO-cross-sensor,hgb,array,reference,0,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,0,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,array,reference,0,0,10m,DJI Mini 4 Pro,DJI Neo 2,100
+LODO-cross-sensor,hgb,array,reference,0,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,69
+LODO-cross-sensor,hgb,array,reference,0,0,pooled,DJI Flip,DJI Flip,365
+LODO-cross-sensor,hgb,array,reference,0,0,pooled,DJI Flip,DJI Neo 2,162
+LODO-cross-sensor,hgb,array,reference,0,0,pooled,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,0,0,pooled,DJI Neo 2,DJI Flip,2
+LODO-cross-sensor,hgb,array,reference,0,0,pooled,DJI Neo 2,DJI Neo 2,489
+LODO-cross-sensor,hgb,array,reference,0,0,pooled,DJI Neo 2,DJI Mini 4 Pro,1
+LODO-cross-sensor,hgb,array,reference,0,0,pooled,DJI Mini 4 Pro,DJI Flip,1
+LODO-cross-sensor,hgb,array,reference,0,0,pooled,DJI Mini 4 Pro,DJI Neo 2,160
+LODO-cross-sensor,hgb,array,reference,0,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,348
+LODO-cross-sensor,hgb,reference,array,0,1,2m,DJI Flip,DJI Flip,152
+LODO-cross-sensor,hgb,reference,array,0,1,2m,DJI Flip,DJI Neo 2,24
+LODO-cross-sensor,hgb,reference,array,0,1,2m,DJI Flip,DJI Mini 4 Pro,7
+LODO-cross-sensor,hgb,reference,array,0,1,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,1,2m,DJI Neo 2,DJI Neo 2,168
+LODO-cross-sensor,hgb,reference,array,0,1,2m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO-cross-sensor,hgb,reference,array,0,1,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,1,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-sensor,hgb,reference,array,0,1,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-sensor,hgb,reference,array,0,1,5m,DJI Flip,DJI Flip,160
+LODO-cross-sensor,hgb,reference,array,0,1,5m,DJI Flip,DJI Neo 2,12
+LODO-cross-sensor,hgb,reference,array,0,1,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,reference,array,0,1,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,1,5m,DJI Neo 2,DJI Neo 2,163
+LODO-cross-sensor,hgb,reference,array,0,1,5m,DJI Neo 2,DJI Mini 4 Pro,3
+LODO-cross-sensor,hgb,reference,array,0,1,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,1,5m,DJI Mini 4 Pro,DJI Neo 2,14
+LODO-cross-sensor,hgb,reference,array,0,1,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,145
+LODO-cross-sensor,hgb,reference,array,0,1,10m,DJI Flip,DJI Flip,126
+LODO-cross-sensor,hgb,reference,array,0,1,10m,DJI Flip,DJI Neo 2,44
+LODO-cross-sensor,hgb,reference,array,0,1,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,reference,array,0,1,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,1,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-sensor,hgb,reference,array,0,1,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,reference,array,0,1,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,1,10m,DJI Mini 4 Pro,DJI Neo 2,28
+LODO-cross-sensor,hgb,reference,array,0,1,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,141
+LODO-cross-sensor,hgb,reference,array,0,1,pooled,DJI Flip,DJI Flip,438
+LODO-cross-sensor,hgb,reference,array,0,1,pooled,DJI Flip,DJI Neo 2,80
+LODO-cross-sensor,hgb,reference,array,0,1,pooled,DJI Flip,DJI Mini 4 Pro,7
+LODO-cross-sensor,hgb,reference,array,0,1,pooled,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,1,pooled,DJI Neo 2,DJI Neo 2,503
+LODO-cross-sensor,hgb,reference,array,0,1,pooled,DJI Neo 2,DJI Mini 4 Pro,5
+LODO-cross-sensor,hgb,reference,array,0,1,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,reference,array,0,1,pooled,DJI Mini 4 Pro,DJI Neo 2,42
+LODO-cross-sensor,hgb,reference,array,0,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,456
+LODO-cross-sensor,hgb,array,reference,1,0,2m,DJI Flip,DJI Flip,115
+LODO-cross-sensor,hgb,array,reference,1,0,2m,DJI Flip,DJI Neo 2,67
+LODO-cross-sensor,hgb,array,reference,1,0,2m,DJI Flip,DJI Mini 4 Pro,1
+LODO-cross-sensor,hgb,array,reference,1,0,2m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,hgb,array,reference,1,0,2m,DJI Neo 2,DJI Neo 2,168
+LODO-cross-sensor,hgb,array,reference,1,0,2m,DJI Neo 2,DJI Mini 4 Pro,1
+LODO-cross-sensor,hgb,array,reference,1,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,array,reference,1,0,2m,DJI Mini 4 Pro,DJI Neo 2,86
+LODO-cross-sensor,hgb,array,reference,1,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,84
+LODO-cross-sensor,hgb,array,reference,1,0,5m,DJI Flip,DJI Flip,169
+LODO-cross-sensor,hgb,array,reference,1,0,5m,DJI Flip,DJI Neo 2,5
+LODO-cross-sensor,hgb,array,reference,1,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,1,0,5m,DJI Neo 2,DJI Flip,2
+LODO-cross-sensor,hgb,array,reference,1,0,5m,DJI Neo 2,DJI Neo 2,160
+LODO-cross-sensor,hgb,array,reference,1,0,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,1,0,5m,DJI Mini 4 Pro,DJI Flip,7
+LODO-cross-sensor,hgb,array,reference,1,0,5m,DJI Mini 4 Pro,DJI Neo 2,8
+LODO-cross-sensor,hgb,array,reference,1,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,155
+LODO-cross-sensor,hgb,array,reference,1,0,10m,DJI Flip,DJI Flip,159
+LODO-cross-sensor,hgb,array,reference,1,0,10m,DJI Flip,DJI Neo 2,11
+LODO-cross-sensor,hgb,array,reference,1,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,1,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-sensor,hgb,array,reference,1,0,10m,DJI Neo 2,DJI Neo 2,161
+LODO-cross-sensor,hgb,array,reference,1,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-sensor,hgb,array,reference,1,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-sensor,hgb,array,reference,1,0,10m,DJI Mini 4 Pro,DJI Neo 2,65
+LODO-cross-sensor,hgb,array,reference,1,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,104
+LODO-cross-sensor,hgb,array,reference,1,0,pooled,DJI Flip,DJI Flip,443
+LODO-cross-sensor,hgb,array,reference,1,0,pooled,DJI Flip,DJI Neo 2,83
+LODO-cross-sensor,hgb,array,reference,1,0,pooled,DJI Flip,DJI Mini 4 Pro,1
+LODO-cross-sensor,hgb,array,reference,1,0,pooled,DJI Neo 2,DJI Flip,2
+LODO-cross-sensor,hgb,array,reference,1,0,pooled,DJI Neo 2,DJI Neo 2,489
+LODO-cross-sensor,hgb,array,reference,1,0,pooled,DJI Neo 2,DJI Mini 4 Pro,1
+LODO-cross-sensor,hgb,array,reference,1,0,pooled,DJI Mini 4 Pro,DJI Flip,7
+LODO-cross-sensor,hgb,array,reference,1,0,pooled,DJI Mini 4 Pro,DJI Neo 2,159
+LODO-cross-sensor,hgb,array,reference,1,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,343
+LODO-cross-slot,hgb,array,array,0,1,2m,DJI Flip,DJI Flip,180
+LODO-cross-slot,hgb,array,array,0,1,2m,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,hgb,array,array,0,1,2m,DJI Flip,DJI Mini 4 Pro,2
+LODO-cross-slot,hgb,array,array,0,1,2m,DJI Neo 2,DJI Flip,2
+LODO-cross-slot,hgb,array,array,0,1,2m,DJI Neo 2,DJI Neo 2,168
+LODO-cross-slot,hgb,array,array,0,1,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,0,1,2m,DJI Mini 4 Pro,DJI Flip,14
+LODO-cross-slot,hgb,array,array,0,1,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,hgb,array,array,0,1,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,156
+LODO-cross-slot,hgb,array,array,0,1,5m,DJI Flip,DJI Flip,172
+LODO-cross-slot,hgb,array,array,0,1,5m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,hgb,array,array,0,1,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,0,1,5m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,hgb,array,array,0,1,5m,DJI Neo 2,DJI Neo 2,166
+LODO-cross-slot,hgb,array,array,0,1,5m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,0,1,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,hgb,array,array,0,1,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,hgb,array,array,0,1,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO-cross-slot,hgb,array,array,0,1,10m,DJI Flip,DJI Flip,170
+LODO-cross-slot,hgb,array,array,0,1,10m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,hgb,array,array,0,1,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,0,1,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,hgb,array,array,0,1,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-slot,hgb,array,array,0,1,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,0,1,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,hgb,array,array,0,1,10m,DJI Mini 4 Pro,DJI Neo 2,1
+LODO-cross-slot,hgb,array,array,0,1,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,168
+LODO-cross-slot,hgb,array,array,0,1,pooled,DJI Flip,DJI Flip,522
+LODO-cross-slot,hgb,array,array,0,1,pooled,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,hgb,array,array,0,1,pooled,DJI Flip,DJI Mini 4 Pro,2
+LODO-cross-slot,hgb,array,array,0,1,pooled,DJI Neo 2,DJI Flip,2
+LODO-cross-slot,hgb,array,array,0,1,pooled,DJI Neo 2,DJI Neo 2,506
+LODO-cross-slot,hgb,array,array,0,1,pooled,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,0,1,pooled,DJI Mini 4 Pro,DJI Flip,14
+LODO-cross-slot,hgb,array,array,0,1,pooled,DJI Mini 4 Pro,DJI Neo 2,1
+LODO-cross-slot,hgb,array,array,0,1,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,483
+LODO-cross-slot,hgb,array,array,1,0,2m,DJI Flip,DJI Flip,181
+LODO-cross-slot,hgb,array,array,1,0,2m,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,hgb,array,array,1,0,2m,DJI Flip,DJI Mini 4 Pro,1
+LODO-cross-slot,hgb,array,array,1,0,2m,DJI Neo 2,DJI Flip,1
+LODO-cross-slot,hgb,array,array,1,0,2m,DJI Neo 2,DJI Neo 2,169
+LODO-cross-slot,hgb,array,array,1,0,2m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,1,0,2m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,hgb,array,array,1,0,2m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,hgb,array,array,1,0,2m,DJI Mini 4 Pro,DJI Mini 4 Pro,170
+LODO-cross-slot,hgb,array,array,1,0,5m,DJI Flip,DJI Flip,172
+LODO-cross-slot,hgb,array,array,1,0,5m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,hgb,array,array,1,0,5m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,1,0,5m,DJI Neo 2,DJI Flip,1
+LODO-cross-slot,hgb,array,array,1,0,5m,DJI Neo 2,DJI Neo 2,163
+LODO-cross-slot,hgb,array,array,1,0,5m,DJI Neo 2,DJI Mini 4 Pro,2
+LODO-cross-slot,hgb,array,array,1,0,5m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,hgb,array,array,1,0,5m,DJI Mini 4 Pro,DJI Neo 2,0
+LODO-cross-slot,hgb,array,array,1,0,5m,DJI Mini 4 Pro,DJI Mini 4 Pro,159
+LODO-cross-slot,hgb,array,array,1,0,10m,DJI Flip,DJI Flip,170
+LODO-cross-slot,hgb,array,array,1,0,10m,DJI Flip,DJI Neo 2,0
+LODO-cross-slot,hgb,array,array,1,0,10m,DJI Flip,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,1,0,10m,DJI Neo 2,DJI Flip,0
+LODO-cross-slot,hgb,array,array,1,0,10m,DJI Neo 2,DJI Neo 2,172
+LODO-cross-slot,hgb,array,array,1,0,10m,DJI Neo 2,DJI Mini 4 Pro,0
+LODO-cross-slot,hgb,array,array,1,0,10m,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,hgb,array,array,1,0,10m,DJI Mini 4 Pro,DJI Neo 2,1
+LODO-cross-slot,hgb,array,array,1,0,10m,DJI Mini 4 Pro,DJI Mini 4 Pro,168
+LODO-cross-slot,hgb,array,array,1,0,pooled,DJI Flip,DJI Flip,523
+LODO-cross-slot,hgb,array,array,1,0,pooled,DJI Flip,DJI Neo 2,1
+LODO-cross-slot,hgb,array,array,1,0,pooled,DJI Flip,DJI Mini 4 Pro,1
+LODO-cross-slot,hgb,array,array,1,0,pooled,DJI Neo 2,DJI Flip,2
+LODO-cross-slot,hgb,array,array,1,0,pooled,DJI Neo 2,DJI Neo 2,504
+LODO-cross-slot,hgb,array,array,1,0,pooled,DJI Neo 2,DJI Mini 4 Pro,2
+LODO-cross-slot,hgb,array,array,1,0,pooled,DJI Mini 4 Pro,DJI Flip,0
+LODO-cross-slot,hgb,array,array,1,0,pooled,DJI Mini 4 Pro,DJI Neo 2,1
+LODO-cross-slot,hgb,array,array,1,0,pooled,DJI Mini 4 Pro,DJI Mini 4 Pro,497
