@@ -1,83 +1,71 @@
-% CiO-Drone-Acoustic data descriptor -- journal draft.
-% Compiler: pdfLaTeX + BibTeX. Figures in figures/ are produced by analysis/figures.py.
-\documentclass[journal]{IEEEtran}
+% CiO-Drone-Acoustic -- IEEE Data Descriptions Descriptor article.
+% Compiler: pdfLaTeX + BibTeX. Class: IEEEoj-data.cls (journal template).
+% Figures in figures/ are produced by analysis/figures.py.
+\documentclass{IEEEoj-data}
 
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{booktabs}
 \usepackage{cite}
-\usepackage{url}
-\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx,color}
+\usepackage{textcomp}
+\usepackage{booktabs}
 \usepackage{siunitx}
-\usepackage{xcolor}
-\usepackage{multirow}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{balance}
 \sisetup{detect-weight=true,range-phrase=--}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\AtBeginDocument{\definecolor{ojcolor}{cmyk}{0.93,0.59,0.15,0.02}}
 
 \begin{document}
 
-\title{CiO-Drone-Acoustic: Paired Reference-Microphone and Microphone-Array Recordings of Small Multirotor Aircraft Indoors, with Technical Validation}
+\title{{\color{black}\textbf{Descriptor:}} \textit{CiO-Drone-Acoustic} (CiO)}
 
-\author{Gustavo~Fagundes~de~Siqueira and Andre~Rossi~Kuroswiski%
-\thanks{The authors are with the CONCEPTIO Laboratory, Instituto Tecnol\'ogico de Aeron\'autica (ITA), S\~ao Jos\'e dos Campos, SP, Brazil. Corresponding author: A.~R.~Kuroswiski (ORCID 0000-0003-1549-2434).}%
-\thanks{Dataset: \protect\url{https://doi.org/10.5281/zenodo.23170386}. Validation code: \protect\url{https://github.com/andrekuros/acustic-detection-dataset-eval}.}}
-
-\maketitle
+\author{GUSTAVO FAGUNDES DE SIQUEIRA\authorrefmark{1}, AND ANDRE ROSSI KUROSWISKI\authorrefmark{1}}
+\affil{CONCEPTIO Laboratory, Instituto Tecnol\'ogico de Aeron\'autica (ITA), S\~ao Jos\'e dos Campos, SP, Brazil}
+\corresp{CORRESPONDING AUTHOR: Andre Rossi Kuroswiski (ORCID 0000-0003-1549-2434; e-mail: not recorded).}
+\markboth{IEEE-DATA Descriptor Article}{Fagundes de Siqueira and Rossi Kuroswiski}
 
 \begin{abstract}
-CiO-Drone-Acoustic is an indoor collection of thirteen takes of four DJI multirotors: the DJI Flip (sub-\SI{249}{\gram}), Neo~2, Mini~4 Pro and Matrice~350.
-Each take was captured at the same time by a mono reference microphone (\SI{44.1}{\kilo\hertz}) and an eight-slot array (\SI{16}{\kilo\hertz}).
+CiO-Drone-Acoustic is an indoor collection of thirteen takes of four DJI multirotors: the DJI Flip, a sub-\SI{249}{\gram} aircraft; the Neo~2; the Mini~4 Pro; and the Matrice~350.
+Each take was recorded at the same time by a mono Behringer reference microphone at \SI{44.1}{\kilo\hertz} and an eight-slot array stored at \SI{16}{\kilo\hertz}.
+Twelve takes were recorded on 22~May~2026, and the Matrice~350 take was recorded on 16~September~2026, at the CONCEPTIO Laboratory of the Instituto Tecnol\'ogico de Aeron\'autica in S\~ao Jos\'e dos Campos, Brazil.
+Nine takes are the Flip, Neo~2, and Mini~4 Pro at sidecar distances of 2, 5, and \SI{10}{\meter}.
+Those distances are protocol labels.
+The collection has no range log.
+The other four takes are one unguarded Mini~4 Pro free flight, two multi-aircraft free flights, and one Matrice~350 pass.
+Version~0.1 of the deposit stores the raw and synchronized audio, the catalog, a three-window channel audit, and manufacturer sheets.
 The synchronized files total \SI{49.70}{\minute} on the reference and \SI{49.56}{\minute} on the array.
-Nine takes are the Flip, Neo~2 and Mini~4 Pro at sidecar distances of 2, 5 and \SI{10}{\meter}.
-The other four are an unguarded Mini~4 Pro free flight, two multi-aircraft free flights, and one Matrice~350 pass.
-The sidecar distances are protocol labels; no range log was recorded.
-The validation re-measures alignment, clock drift, array slot layout, reference dropouts and level from the public files.
-Nine synchronized pairs have median lags within \SI{64.3}{\milli\second}, and those nine pairs drift by \SIrange{190}{368}{ppm}.
-The remaining offset pair, \texttt{flip\_5m}, drifts by \SI{-151}{ppm}.
-Four pairs are offset by \SI{-3.59}{}, \SI{-2.11}{}, \SI{+0.40}{} and \SI{+1.90}{\second}.
-The array delivers at most five acoustic slots per take, and the slot positions rotate between takes.
-Median reference level falls by \SIrange{3.9}{5.3}{\decibel} from the 2\,m to the 10\,m sidecar labels, against \SI{14}{\decibel} for free-field spreading.
-A closed-set log-mel check on the nine fixed-distance takes stays high under leave-one-distance-out on the reference and on both array slots, at each sidecar distance.
-That score is not a range-generalization result.
-Training on one sensor and testing on the other lowers balanced accuracy by an amount that depends on the model, the transfer direction, the array slot and the held-out take; the errors concentrate in one aircraft class, and the damaged class changes with the model.
-Each distance is one take, the 1\,s segments inside a take are dependent, and no uncertainty across takes was estimated.
-The release contains no noise-only recording, so detection is not evaluated.
-Version~0.1 of the deposit holds the audio, catalog, channel audit and manufacturer sheets.
-The channel map and the measured offsets are in the companion repository.
+The companion repository documents the file layout and the checks used to inspect alignment, clock drift, array-slot identity, reference dropouts, and level.
+Hardware models, room geometry, sensor coordinates, the flight protocol, funding, and the deposit license were not recorded in the files used for this description.\\
+\\
+{\textcolor{ieeedata}{\abstractheadfont\bfseries{IEEE SOCIETY/COUNCIL}}} not recorded\\
+\\
+{\textcolor{ieeedata}{\abstractheadfont\bfseries{DATA DOI/PID}}} 10.5281/zenodo.23170386\\
+\\
+{\textcolor{ieeedata}{\abstractheadfont\bfseries{DATA TYPE/LOCATION}}} Audio; CONCEPTIO Laboratory, ITA, S\~ao Jos\'e dos Campos, Brazil
 \end{abstract}
 
 \begin{IEEEkeywords}
-paired microphone recordings, microphone array, indoor multirotor audio, clock drift, channel layout, data leakage
+acoustic recordings, channel layout, clock drift, indoor audio, microphone array, multirotor aircraft, paired sensors
 \end{IEEEkeywords}
 
-%==========================================================================
-\section{Introduction}
-\IEEEPARstart{A}{coustic} sensing is a passive, low-cost complement to radar, radio-frequency and electro-optical sensing of small uncrewed aircraft systems (UAS)~\cite{taha2019review}.
-Public recordings used for that work were often designed for other questions: arrays carried by the aircraft for source localization in ego-noise~\cite{strauss2018dregon,gupta2025droneaudioset}, fixed arrays with tracked source pose for localization~\cite{jekaterynczuk2025uavirbase}, outdoor ground arrays for noise certification~\cite{ramosromero2023dronenoise,ramosromero2023ast}, or short single-channel clips aggregated for classifier training~\cite{alemadi2019audio,dads,wang2025multiclass}.
-The sets in Table~\ref{tab:related} do not provide the same flight on two microphone chains together with a file audit of channel identity, alignment and unusable segments.
+\maketitle
 
-This paper describes CiO-Drone-Acoustic~\cite{ciodata}, an indoor collection recorded at the CONCEPTIO Laboratory, ITA, in which every take is captured by a mono reference microphone and an eight-slot microphone array at the same time.
-Its contributions are:
-\begin{enumerate}
-\item a release of 13 paired takes (\SI{3165.7}{\second} raw reference audio) of four DJI aircraft, with English file layout, sidecars and a catalog (Sections~\ref{sec:acq}--\ref{sec:records});
-\item a technical validation that re-measures sensor alignment, clock drift, array channel layout, reference-channel dropouts and level against sidecar distance directly from the audio. Container-length differences larger than \SI{1}{\second} flag the four mis-aligned pairs, but they do not give the measured offset $\tau$ or the rotating channel order (Section~\ref{sec:validation});
-\item a closed-set identification check with leakage-aware protocols, including cross-sensor and cross-slot evaluation, and a usage recipe (Sections~\ref{sec:baseline}--\ref{sec:usage}).
-\end{enumerate}
-All numbers in this paper are produced by the scripts in the companion repository from the public Zenodo files.
+\section*{BACKGROUND}
 
-%==========================================================================
-\section{Related datasets}\label{sec:related}
-Table~\ref{tab:related} positions the release.
-The closest single-sensor resources for identification are clip collections~\cite{alemadi2019audio,dads,wang2025multiclass}; they offer more aircraft models but a single, often unspecified, microphone chain.
-The multi-sensor set of Svanstr\"om \emph{et al.}~\cite{svanstrom2021dataset} pairs audio with video, not two audio sensors.
-Array datasets~\cite{strauss2018dregon,jekaterynczuk2025uavirbase,gupta2025droneaudioset} target localization or ego-noise rather than identification of the emitting aircraft.
-CiO-Drone-Acoustic is small by comparison; what it adds is two simultaneous acoustic chains per take and an audit of how they relate.
+Public acoustic recordings of small uncrewed aircraft are often built for a different question from paired identification on two microphone chains.
+Some sets place an array on the aircraft for source localization in ego-noise~\cite{strauss2018dregon,gupta2025droneaudioset}.
+Others use a fixed ground array with tracked pose~\cite{jekaterynczuk2025uavirbase}, an outdoor microphone line for noise characterization~\cite{ramosromero2023dronenoise,ramosromero2023ast}, or short single-channel clips for classifier training~\cite{alemadi2019audio,dads,wang2025multiclass}.
+Svanstr\"om \emph{et al.}~\cite{svanstrom2021dataset} pair audio with video.
+Table~\ref{tab:related} lists these resources by design.
+None of the cited descriptions provides the same flight on two simultaneous acoustic chains together with a file audit of channel identity, alignment, and unusable segments.
 
-\begin{table}[t]
+\begin{table*}[t]
 \caption{Public acoustic UAS recordings, by design. Descriptions are limited to what the cited papers state.}
 \label{tab:related}
-\centering\scriptsize
-\setlength{\tabcolsep}{2.5pt}
-\begin{tabular}{@{}p{2.15cm}p{1.35cm}p{2.2cm}p{2.1cm}@{}}
+\centering\footnotesize
+\begin{tabular}{@{}llll@{}}
 \toprule
 Dataset & Setting & Sensors & Primary task \\
 \midrule
@@ -91,36 +79,51 @@ Wang~\cite{wang2025multiclass} & real-world & single channel & 32-class identifi
 \textbf{CiO (this work)} & indoor & mono reference + 8-slot array, same take & paired identification \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table*}
 
-%==========================================================================
-\section{Data acquisition}\label{sec:acq}
-\subsection{Sensors}
-The \emph{reference} is a single Behringer channel recorded at \SI{44.1}{\kilo\hertz}; samples are stored as IEEE float32 (WAVE format~3) but lie on the 16-bit grid ($k/32768$), i.e.\ the effective resolution is 16 bits.
-The \emph{array} is recorded as eight slots at \SI{16}{\kilo\hertz}, 16-bit PCM.
+CiO-Drone-Acoustic~\cite{ciodata} is a small indoor collection recorded at the CONCEPTIO Laboratory, ITA.
+Every take is captured by a mono reference microphone and an eight-slot array at the same time.
+The deposit is useful for reuse studies that need both chains, a catalog of take identity, and an audit of how the two files relate.
+The repository records no previous publication that uses this dataset.
+
+\section*{COLLECTION METHODS AND DESIGN}
+
+The reference is a single Behringer channel recorded at \SI{44.1}{\kilo\hertz}.
+Samples are stored as IEEE float32 (WAVE format~3) and lie on the 16-bit grid ($k/32768$).
+The array is stored as eight slots at \SI{16}{\kilo\hertz}, 16-bit PCM.
 The processing note calls the array a six-microphone circular array.
 The collection does not name the Behringer interface or microphone model, the ReSpeaker kit or driver version, or the recording host.
+Those hardware fields are missing.
 Gains recorded in every sidecar are eight ones.
-A slot index in the stored files does not identify a physical microphone (Section~\ref{sec:layout}).
+A slot index in the stored files does not identify a physical microphone.
 
-\subsection{Venue and protocol}
 All takes were flown indoors at the CONCEPTIO Laboratory.
 Twelve takes were recorded on 22~May~2026 and the Matrice~350 take on 16~September~2026.
-The collection does not record room dimensions, surface materials, reverberation time, sensor coordinates, mounting height, the separation between the reference microphone and the array, or the array orientation.
-The fixed-distance takes are labelled 2, 5 and \SI{10}{\meter} in the sidecar; these are nominal distances, and no range or trajectory log was recorded.
-The collection does not record whether those takes were hovers or manoeuvres, the flight height, or what the free flights comprised beyond the sidecar distance string \texttt{free}.
-Each take starts with a metallic strike used to align the two sensors; the processing note of the collection states that a \SI{3}{\kilo\hertz} high-pass filter was used only to locate that strike and that the stored samples are unfiltered.
+Room dimensions, surface materials, reverberation time, sensor coordinates, mounting height, the separation between the reference microphone and the array, and the array orientation were not recorded.
+Those geometry fields are missing.
+The fixed-distance takes are labelled 2, 5 and \SI{10}{\meter} in the sidecar.
+These are nominal distances.
+No range or trajectory log was recorded.
+Whether those takes were hovers or manoeuvres, the flight height, and what the free flights comprised beyond the sidecar distance string \texttt{free} were not recorded.
+The flight protocol is therefore missing beyond the sidecar labels.
+Each take starts with a metallic strike used to align the two sensors.
+The processing note states that a \SI{3}{\kilo\hertz} high-pass filter was used only to locate that strike and that the stored samples are unfiltered.
 
-\subsection{Aircraft and conditions}
 Table~\ref{tab:takes} lists the 13 takes.
 The class called Flip is the DJI Flip, the sub-\SI{249}{\gram} aircraft.
 The source sidecar string ``DJI FPV Flip'' is a mislabel; the package sidecars and \texttt{catalog.csv} use DJI Flip.
 The manufacturer sheet stored with those takes still lists a 795\,g aircraft with DJI FPV specifications.
+That sheet is copied manufacturer data, not a campaign measurement, and it does not match the flown class.
 Three aircraft (DJI Flip, Neo~2, Mini~4 Pro) were recorded at each of the three nominal distances.
-The Mini~4 Pro was also flown freely with its propeller guard removed; the Neo~2 and Mini~4 Pro were flown together; all four aircraft were flown together; and the Matrice~350 flew one pass labelled ``10m, 5m and 2m''.
+The Mini~4 Pro was also flown freely with its propeller guard removed.
+The Neo~2 and Mini~4 Pro were flown together.
+All four aircraft were flown together.
+The Matrice~350 flew one pass labelled ``10m, 5m and 2m''.
+The two multi-aircraft takes have no time marks that assign a segment to one airframe.
+There is one take per cell and no repeated trial.
 
 \begin{table*}[t]
-\caption{Takes, synchronized durations, and measured properties. $\Delta_\text{cont}$: synchronized reference minus array container length. $\tau$: median measured array lag relative to the reference (Section~\ref{sec:sync}); $\dot\tau$: fitted relative clock drift. Acoustic channels are 1-based slot indices in the WAV file. Dropout: total reference time at $\le$2\,LSB in the synchronized file. $L$: median 1-s level (reference). $f_\text{dom}$: median dominant spectral peak in \SIrange{150}{1500}{\hertz} (interquartile range). $^\dagger$\texttt{multi\_flip\_neo2\_mini4pro\_matrice\_free}. Bold: values that require action (Section~\ref{sec:usage}).}
+\caption{Takes, synchronized durations, and measured properties. $\Delta_\text{cont}$: synchronized reference minus array container length. $\tau$: median measured array lag relative to the reference; $\dot\tau$: fitted relative clock drift. Acoustic channels are 1-based slot indices in the WAV file. Dropout: total reference time at $\le$2\,LSB in the synchronized file. $L$: median 1-s level (reference). $f_\text{dom}$: median dominant spectral peak in \SIrange{150}{1500}{\hertz} (interquartile range). $^\dagger$\texttt{multi\_flip\_neo2\_mini4pro\_matrice\_free}. Bold: values that require action.}
 \label{tab:takes}
 \centering\scriptsize
 \setlength{\tabcolsep}{3pt}
@@ -145,45 +148,36 @@ Take id & Aircraft, condition & Sync.\,(s) & $\Delta_\text{cont}$ (s) & $\tau$ (
 \end{tabular}
 \end{table*}
 
-%==========================================================================
-\section{Data records}\label{sec:records}
-The deposit~\cite{ciodata} is version 0.1.
-The companion repository does not confirm a license: it contains no \texttt{LICENSE} file, and \texttt{README.md} leaves the license unset pending author confirmation.
-Version~0.1 holds one zip per aircraft or flight: \texttt{flip.zip}, \texttt{neo2.zip} and \texttt{mini4pro.zip} contain folders \texttt{2m}, \texttt{5m} and \texttt{10m}; each of the four other flights is one folder.
-Every take folder holds the same five files: \texttt{raw\_reference.wav}, \texttt{raw\_array.wav}, \texttt{synchronized\_reference.wav}, \texttt{synchronized\_array.wav}, and \texttt{sidecar.json} (\texttt{timestamp}, \texttt{aircraft}, \texttt{distance}, \texttt{gains}).
-\texttt{catalog.csv} indexes the takes with container durations; \texttt{channel\_audit.csv} gives three-window levels of the eight array slots; \texttt{aircraft\_specifications.json} merges the manufacturer sheets in English (copied manufacturer data, not measurements).
-The Flip block of that file is the 795\,g FPV sheet.
-The Neo block describes the 135\,g DJI Neo, not Neo~2.
-Totals are \SI{3165.70}{\second} raw reference, \SI{3159.04}{\second} raw array, \SI{2982.16}{\second} synchronized reference and \SI{2973.53}{\second} synchronized array.
-The source share additionally held one-second slices, a six-channel mono split and spectrogram images; these are exact derivatives of the synchronized audio and were not deposited.
-Sidecar strings that were wrong or in Portuguese on the source share were corrected in the package (e.g.\ the Matrice sidecar read ``DJI Flip''); the catalog records each correction.
-Version~0.1 does not include the channel map, the measured offsets of Table~\ref{tab:takes}, or a Neo~2 manufacturer block.
-Those quantities are in the companion repository (\texttt{results/array\_layout.csv}, \texttt{results/sync\_summary.csv}).
+\section*{VALIDATION AND QUALITY}
 
-%==========================================================================
-\section{Technical validation}\label{sec:validation}
-All checks run on the public Zenodo files; scripts are listed in Section~\ref{sec:code}.
+All checks run on the public Zenodo files.
+Scripts are listed in the source-code section.
 
-\subsection{Format, clipping and reference dropouts}
 All 52 WAV files open with the stated rates and channel counts, and their lengths match the six-decimal durations in \texttt{catalog.csv}.
 No reference sample reaches $|x|\ge0.999$ (peaks \SIrange{-5.4}{-3.4}{dBFS}) and no array sample reaches full scale (peaks \SIrange{-21.0}{-18.2}{dBFS}).
-The reference contains intervals in which the signal collapses to $\le$2\,LSB while the array continues to record the aircraft at its usual level; these are recording dropouts, not silence.
+The reference contains intervals in which the signal collapses to $\le$2\,LSB while the array continues to record the aircraft at its usual level.
+These are recording dropouts, not silence.
 The integrity check marks a dropout as a 100\,ms frame whose samples are all $\le$2\,LSB.
-In the synchronized files they total \SI{18.2}{\second} in 15 intervals for \texttt{neo2\_10m}, \SI{5.1}{\second} for the four-aircraft flight and \SI{6.7}{\second} for the Matrice pass (mostly between 547 and \SI{580}{\second}); every other take has at most \SI{0.4}{\second}.
+In the synchronized files they total \SI{18.2}{\second} in 15 intervals for \texttt{neo2\_10m}, \SI{5.1}{\second} for the four-aircraft flight and \SI{6.7}{\second} for the Matrice pass (mostly between 547 and \SI{580}{\second}).
+Every other take has at most \SI{0.4}{\second}.
 Their start times are listed in \texttt{results/integrity.csv} and should be masked before training or evaluation.
 The baseline feature script uses a different mask: it drops a 1\,s segment only when every sample in that second is $\le$2\,LSB.
 
-\subsection{Array channel layout}\label{sec:layout}
-We classify each array slot on its 1-s levels in the synchronized file as \emph{dead} (median $\le\SI{-70}{dBFS}$), \emph{constant} (standard deviation of 1-s levels $<\SI{0.8}{\decibel}$) or \emph{acoustic}.
+Each array slot is classified on its 1-s levels in the synchronized file as \emph{dead} (median $\le\SI{-70}{dBFS}$), \emph{constant} (standard deviation of 1-s levels $<\SI{0.8}{\decibel}$) or \emph{acoustic}.
 Fig.~\ref{fig:layout} shows the result.
-No take has more than five acoustic slots, although the processing note describes a six-microphone array; twelve takes have one constant slot, and the remaining slots are dead.
-In nine takes the pattern is a cyclic rotation of [five acoustic, one constant, two dead]; three takes (\texttt{flip\_5m}, \texttt{neo2\_2m}, \texttt{neo2\_5m}) have four acoustic slots and \texttt{mini4pro\_noguard\_free} has one.
+No take has more than five acoustic slots, although the processing note describes a six-microphone array.
+Twelve takes have one constant slot, and the remaining slots are dead.
+In nine takes the pattern is a cyclic rotation of [five acoustic, one constant, two dead].
+Three takes (\texttt{flip\_5m}, \texttt{neo2\_2m}, \texttt{neo2\_5m}) have four acoustic slots and \texttt{mini4pro\_noguard\_free} has one.
 The position of the block changes between takes.
 Random rotation of the slot order between recordings is a reported fault of the driver for this array family~\cite{seeedissue309}.
-Two consequences follow: a slot index in the file does not identify a physical microphone, so any processing that depends on array geometry (beamforming, direction of arrival) must first recover the mapping for each take; and the six-channel mono export of the source share, which kept slots 1--6, dropped acoustic slots 7--8 in eight takes and kept dead slots.
+A slot index in the file does not identify a physical microphone, so any processing that depends on array geometry must first recover the mapping for each take.
+The six-channel mono export of the source share, which kept slots 1--6, dropped acoustic slots 7--8 in eight takes and kept dead slots.
 The channel map in \texttt{results/array\_layout.csv} replaces that export.
 Slot~0 and slot~1 below are the first and second acoustic entries of that map, not physical microphone indices.
-The three-window audit deposited with v0.1 agrees with this classification on all acoustic slots; its level ranges come from single 2-s windows and should not be read as a flight profile.
+The three-window audit deposited with v0.1 agrees with this classification on all acoustic slots.
+Its level ranges come from single 2-s windows and should not be read as a flight profile.
+The physical channel map of each take, beyond this rotation pattern, was not recorded.
 
 \begin{figure}[t]
 \centering\includegraphics[width=\columnwidth]{figures/fig_array_layout.pdf}
@@ -191,20 +185,23 @@ The three-window audit deposited with v0.1 agrees with this classification on al
 \label{fig:layout}
 \end{figure}
 
-\subsection{Reference--array alignment}\label{sec:sync}
 The catalog's $\Delta_\text{cont}$ is a difference of container lengths, not a measured misalignment.
-To measure alignment we resample the synchronized reference to \SI{16}{\kilo\hertz}, band-pass both signals to \SIrange{200}{4000}{\hertz}, and locate a 4-s reference window inside a \SI{34}{\second} window of the first acoustic array slot by normalized cross-correlation, every \SI{10}{\second}.
-Windows whose peak is below eight times the median $|\rho|$, or more than \SI{0.5}{\second} from the take median (false peaks at harmonic periods or dropouts), are discarded (7 of 256).
+To measure alignment the synchronized reference is resampled to \SI{16}{\kilo\hertz}, both signals are band-passed to \SIrange{200}{4000}{\hertz}, and a 4-s reference window is located inside a \SI{34}{\second} window of the first acoustic array slot by normalized cross-correlation, every \SI{10}{\second}.
+Windows whose peak is below eight times the median $|\rho|$, or more than \SI{0.5}{\second} from the take median, are discarded (7 of 256).
 A Theil--Sen fit gives the offset and the relative drift (Table~\ref{tab:takes}, Fig.~\ref{fig:sync}).
 
 In nine pairs the median offset is within \SI{64.3}{\milli\second}.
 Those nine pairs drift by \SIrange{190}{368}{ppm}.
 Four pairs are not aligned: \texttt{flip\_5m} (\SI{-2.106}{\second}, drift \SI{-151}{ppm}), \texttt{neo2\_5m} (\SI{+1.902}{\second}), \texttt{mini4pro\_5m} (\SI{+0.400}{\second}) and \texttt{mini4pro\_noguard\_free} (\SI{-3.589}{\second}).
-These are the four pairs whose container lengths differ by more than a second, but neither the sign nor the size of $\Delta_\text{cont}$ predicts the offset (e.g.\ \SI{+10.56}{\second} versus \SI{+0.40}{\second} for \texttt{mini4pro\_5m}); most of the length difference is in how far one file runs past the other.
+These are the four pairs whose container lengths differ by more than a second.
+Neither the sign nor the size of $\Delta_\text{cont}$ predicts the offset (for example \SI{+10.56}{\second} versus \SI{+0.40}{\second} for \texttt{mini4pro\_5m}).
+Most of the length difference is in how far one file runs past the other.
 Twelve of the thirteen fits show a positive relative drift between \SI{178}{} and \SI{368}{ppm} (median \SI{244}{ppm}).
 The 178\,ppm end of that range is \texttt{mini4pro\_5m}, an offset pair.
-A drift of \SI{368}{ppm} accumulates to \SI{66.2}{\milli\second} over a three-minute take and to about \SI{130}{\milli\second} over the Matrice pass; the alignment strike fixes only the start.
-The per-window residual (median absolute deviation \SIrange{0.8}{42.1}{\milli\second}) is limited by the low waveform similarity of the two chains (valid-window $|\rho|$ from 0.045 to 0.333) and by the periodicity of rotor harmonics, so these figures are an upper bound on the attainable precision, not a sample-accurate alignment.
+A drift of \SI{368}{ppm} accumulates to \SI{66.2}{\milli\second} over a three-minute take and to about \SI{130}{\milli\second} over the Matrice pass.
+The alignment strike fixes only the start.
+The per-window residual (median absolute deviation \SIrange{0.8}{42.1}{\milli\second}) is limited by the low waveform similarity of the two chains (valid-window $|\rho|$ from 0.045 to 0.333) and by the periodicity of rotor harmonics.
+These figures are an upper bound on the attainable precision, not a sample-accurate alignment.
 
 \begin{figure}[t]
 \centering\includegraphics[width=\columnwidth]{figures/fig_sync.pdf}
@@ -212,14 +209,15 @@ The per-window residual (median absolute deviation \SIrange{0.8}{42.1}{\milli\se
 \label{fig:sync}
 \end{figure}
 
-\subsection{Acoustic content}
 Fig.~\ref{fig:spec} shows one minute of each aircraft on the reference.
-The three small aircraft are dominated by rotor harmonics whose frequency moves with manoeuvre; the Matrice~350 is broadband with a low fundamental.
+The three small aircraft are dominated by rotor harmonics whose frequency moves with manoeuvre.
+The Matrice~350 is broadband with a low fundamental.
 Long-term spectra (Fig.~\ref{fig:ltas}) separate the aircraft: the Flip's dominant component lies near \SI{360}{\hertz} with a second line near \SI{2}{\kilo\hertz}, the Neo~2's near \SI{1.07}{\kilo\hertz}, the Mini~4 Pro alternates between components near 280 and \SI{490}{\hertz}, and the Matrice shows a fundamental near \SI{100}{\hertz} with harmonics.
 The median dominant frequency is stable across the three distance takes for the Flip (377, 361 and \SI{361}{\hertz}) and the Neo~2 (1071, 1077 and \SI{1082}{\hertz}).
 The Mini~4 Pro medians are 460, 482 and \SI{285}{\hertz} (Table~\ref{tab:takes}).
 A line near \SI{51}{\hertz} is clear in the long-term spectrum of \texttt{flip\_10m}.
-A bin near \SI{121}{\hertz} is a line on the single-aircraft Flip, Neo~2 and Mini~4 Pro takes; it is not a line on the Matrice pass or the four-aircraft take, where the rotor fundamental sits nearby.
+A bin near \SI{121}{\hertz} is a line on the single-aircraft Flip, Neo~2 and Mini~4 Pro takes.
+It is not a line on the Matrice pass or the four-aircraft take, where the rotor fundamental sits nearby.
 A narrow tone at \SI{2.43}{\kilo\hertz} appears only in \texttt{mini4pro\_5m}.
 
 \begin{figure}[t]
@@ -234,13 +232,11 @@ A narrow tone at \SI{2.43}{\kilo\hertz} appears only in \texttt{mini4pro\_5m}.
 \label{fig:ltas}
 \end{figure}
 
-\paragraph*{Level versus nominal distance}
 Median 1-s levels decrease monotonically with nominal distance for each aircraft on both sensors (Fig.~\ref{fig:level}): on the reference by \SI{4.2}{}, \SI{5.3}{} and \SI{3.9}{\decibel} from 2 to \SI{10}{\meter} for Flip, Neo~2 and Mini~4 Pro, and on the array by \SIrange{2.3}{2.6}{\decibel}.
 The array curve pools every acoustic slot of the take.
-The baseline below uses one acoustic slot at a time.
 Spherical spreading would predict \SI{14}{\decibel}.
 The small slope is what a reverberant room produces beyond its critical distance, and it may also reflect differences between the nominal and actual distance during manoeuvre.
-Distance in this release is therefore a label of the protocol, not a controlled acoustic variable, and a model that generalizes across the three sidecar distances has not been shown to generalize across range.
+Distance in this release is a label of the protocol, not a controlled acoustic variable.
 
 \begin{figure}[t]
 \centering\includegraphics[width=\columnwidth]{figures/fig_level_distance.pdf}
@@ -248,36 +244,93 @@ Distance in this release is therefore a label of the protocol, not a controlled 
 \label{fig:level}
 \end{figure}
 
-%==========================================================================
-\section{Reference baseline}\label{sec:baseline}
-\subsection{Task and features}
-We identify the aircraft among the three that were recorded at fixed distances (DJI Flip, Neo~2, Mini~4 Pro) from 1-s segments.
-Both sensors are brought to \SI{16}{\kilo\hertz}.
-On the array, slot~0 is the first acoustic slot of the channel map and slot~1 is the second; each is a single file channel, not a known physical microphone.
-\texttt{mini4pro\_noguard\_free} has only one acoustic slot and is not used in this check.
-Each segment is described by the mean and standard deviation over frames of 64 log-mel energies (\SIrange{50}{8000}{\hertz}, 1024-point FFT, hop 512) after subtracting the segment's mean log energy, so absolute level, which varies with distance and gain, is not available to the classifier.
-The first and last \SI{5}{\second} of each take are excluded, and a second is dropped only when every sample in that second is $\le$2\,LSB, giving 1528 reference segments and 1531 array segments on each of the two slots.
-Classifiers are an $\ell_2$-regularized logistic regression ($C=0.1$, standardized features, \texttt{max\_iter}${}=5000$, library default solver), a 300-tree random forest (\texttt{min\_samples\_leaf}${}=2$, \texttt{random\_state}${}=0$) and histogram gradient boosting (\texttt{HistGradientBoostingClassifier} with \texttt{max\_iter}${}=300$, \texttt{early\_stopping}${}=$False, \texttt{random\_state}${}=0$).
+\section*{RECORDS AND STORAGE}
 
-\subsection{Protocols}
-\emph{Random}: 5-fold split over segments, ignoring take identity. Adjacent seconds of one take fall in both training and test, which is the leakage pattern documented across ML-based science~\cite{kapoor2023leakage}; we report it only for contrast.
-\emph{LODO}: leave one nominal distance out; train on two takes per aircraft and test on the unseen third.
-Because each distance is one take, LODO is leave-one-take-out.
-\emph{Cross-sensor}: LODO, training on one sensor and testing on the other.
-\emph{Cross-slot}: LODO, training on one acoustic array slot and testing on the other.
+The deposit~\cite{ciodata} is version 0.1.
+The companion repository does not confirm a license: it contains no \texttt{LICENSE} file, and \texttt{README.md} leaves the license unset pending author confirmation.
+The license field is therefore missing.
+Version~0.1 holds one zip per aircraft or flight: \texttt{flip.zip}, \texttt{neo2.zip} and \texttt{mini4pro.zip} contain folders \texttt{2m}, \texttt{5m} and \texttt{10m}; each of the four other flights is one folder.
+Every take folder holds the same five files: \texttt{raw\_reference.wav}, \texttt{raw\_array.wav}, \texttt{synchronized\_reference.wav}, \texttt{synchronized\_array.wav}, and \texttt{sidecar.json}.
+Table~\ref{tab:files} lists the deposited files.
+Table~\ref{tab:sidecar} lists the sidecar keys.
+\texttt{catalog.csv} indexes the takes with container durations.
+\texttt{channel\_audit.csv} gives three-window levels of the eight array slots.
+\texttt{aircraft\_specifications.json} merges the manufacturer sheets in English.
+The Flip block of that file is the 795\,g FPV sheet.
+The Neo block describes the 135\,g DJI Neo, not Neo~2.
+Totals are \SI{3165.70}{\second} raw reference, \SI{3159.04}{\second} raw array, \SI{2982.16}{\second} synchronized reference and \SI{2973.53}{\second} synchronized array.
+The source share additionally held one-second slices, a six-channel mono split and spectrogram images.
+These are exact derivatives of the synchronized audio and were not deposited.
+Sidecar strings that were wrong or in Portuguese on the source share were corrected in the package.
+The catalog records each correction.
+Version~0.1 does not include the channel map, the measured offsets of Table~\ref{tab:takes}, or a Neo~2 manufacturer block.
+Those quantities are in the companion repository (\texttt{results/array\_layout.csv}, \texttt{results/sync\_summary.csv}).
+
+\begin{table*}[t]
+\caption{Files in deposit version 0.1. Each take folder holds the five files named in the text.}
+\label{tab:files}
+\centering\footnotesize
+\begin{tabular}{@{}ll@{}}
+\toprule
+File & Contents \\
+\midrule
+\texttt{flip.zip}, \texttt{neo2.zip}, \texttt{mini4pro.zip} & 2\,m, 5\,m and 10\,m folders \\
+\texttt{mini4pro\_noguard\_free}/ & one unguarded Mini 4 Pro free flight \\
+\texttt{multi\_neo2\_mini4pro\_free}/ & Neo 2 and Mini 4 Pro together \\
+\texttt{multi\_flip\_neo2\_mini4pro\_matrice\_free}/ & all four aircraft, free \\
+\texttt{matrice350}/ & one Matrice 350 pass \\
+\texttt{catalog.csv} & one row per take; container durations \\
+\texttt{channel\_audit.csv} & eight slots, three 2-s windows \\
+\texttt{aircraft\_specifications.json} & copied manufacturer sheets \\
+\texttt{processing\_methodology.pdf} & two-page processing note \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[t]
+\caption{Keys in each \texttt{sidecar.json}.}
+\label{tab:sidecar}
+\centering\scriptsize
+\begin{tabular}{@{}lp{5.6cm}@{}}
+\toprule
+Key & Meaning \\
+\midrule
+\texttt{timestamp} & recording start time \\
+\texttt{aircraft} & package aircraft label \\
+\texttt{distance} & sidecar distance string, not a range log \\
+\texttt{gains} & eight ones on every take \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{INSIGHTS AND NOTES}
+
+A closed-set identification check on the nine fixed-distance takes is reported here as a reuse limit of this session.
+It is not a range-generalization result and not a detection result.
+The three aircraft recorded at fixed distances (DJI Flip, Neo~2, Mini~4 Pro) are identified from 1-s segments.
+Both sensors are brought to \SI{16}{\kilo\hertz}.
+On the array, slot~0 is the first acoustic slot of the channel map and slot~1 is the second.
+\texttt{mini4pro\_noguard\_free} has only one acoustic slot and is not used in this check.
+Each segment is described by the mean and standard deviation over frames of 64 log-mel energies (\SIrange{50}{8000}{\hertz}, 1024-point FFT, hop 512) after subtracting the segment's mean log energy.
+The first and last \SI{5}{\second} of each take are excluded, and a second is dropped only when every sample in that second is $\le$2\,LSB, giving 1528 reference segments and 1531 array segments on each of the two slots.
+Classifiers are an $\ell_2$-regularized logistic regression ($C=0.1$, standardized features, \texttt{max\_iter}${}=5000$), a 300-tree random forest (\texttt{min\_samples\_leaf}${}=2$, \texttt{random\_state}${}=0$) and histogram gradient boosting (\texttt{max\_iter}${}=300$, \texttt{early\_stopping}${}=$False, \texttt{random\_state}${}=0$).
+
+The random split ignores take identity and is reported only for contrast~\cite{kapoor2023leakage}.
+Leave-one-distance-out trains on two takes per aircraft and tests on the unseen third.
+Because each distance is one take, that protocol is leave-one-take-out.
+Cross-sensor evaluation trains on one sensor and tests on the other.
+Cross-slot evaluation trains on one acoustic array slot and tests on the other.
 No interval for a new take, a new room or a new range was computed.
 A bootstrap over 1\,s segments would treat dependent seconds as a sample, so none is reported.
-The 1\,s error runs in \texttt{results/baseline\_dependence.csv} are the dependence record this design can support.
 
-\subsection{Results}
 Table~\ref{tab:baseline} summarizes pooled balanced accuracy.
 Within one sensor, leave-one-distance-out stays high on the reference and on both array slots.
 Every within-sensor distance fold for the three models, on the reference and on both array slots, lies between 0.981 and 1.000 (Table~\ref{tab:bydist}).
 The lowest fold is boosting on array slot~0 at 2\,m (0.981).
-The 10\,m folds, where the Mini~4 Pro median dominant frequency is \SI{285}{\hertz} rather than 460 and \SI{482}{\hertz}, run from 0.990 to 1.000.
-Pooling was not hiding a failed sidecar distance.
-These scores are closed-set identification on nine takes in one room; they are not evidence of range generalization (Section~\ref{sec:validation}).
-The random split does not inflate results much here, but this is a property of this closed set and of a single recording session, not evidence that segment-level splits are safe.
+The 10\,m folds run from 0.990 to 1.000.
+These scores are closed-set identification on nine takes in one room.
+Slot-to-slot leave-one-distance-out stays between 0.987 and 0.999.
+Changing the array slot does not reproduce the cross-sensor gap.
 
 \begin{table*}[t]
 \caption{Pooled balanced accuracy, three-class identification. Slot~0 and slot~1 are the first and second acoustic array slots. Each leave-one-distance-out fold is one take.}
@@ -325,10 +378,7 @@ Array slot 1 & Log.\ reg. & 0.998 & 1.000 & 1.000 \\
 \end{tabular}
 \end{table}
 
-Slot-to-slot leave-one-distance-out stays between 0.987 and 0.999 (Table~\ref{tab:baseline}).
-Changing the array slot does not reproduce the cross-sensor gap.
-
-The cross-sensor gap remains after a second slot and a third model, and it is class-specific (Table~\ref{tab:conf}).
+The cross-sensor gap is class-specific (Table~\ref{tab:conf}).
 Pooled cross-sensor balanced accuracy runs from 0.778 to 0.972 on slot~0 and from 0.779 to 0.969 when slot~1 is used.
 Single cross-sensor folds run from 0.653 (forest, array slot~0 to reference, 2\,m) to 0.982 (logistic regression, array slot~0 to reference, 5\,m).
 Neo~2 recall stays at least 0.974 in every pooled cross-sensor cell.
@@ -372,46 +422,49 @@ On the two-aircraft flight they predicted Mini~4 Pro for 0.905 of reference seco
 On the four-aircraft flight the Mini~4 Pro shares were 0.830 and 0.805.
 The multi-aircraft takes have no time annotation, so these shares are predicted labels, not a measured composition of the flight.
 
-%==========================================================================
-\section{Usage notes}\label{sec:usage}
-\begin{enumerate}
-\item Select array channels from \texttt{results/array\_layout.csv}, not by slot index. Do not use the six-channel export of the source share. Slot~0 and slot~1 in the baseline are the first two acoustic entries of that map.
-\item Shift the array by $\tau$ and, for analyses that need better than \SI{50}{\milli\second}, resample it by $\dot\tau$ (Table~\ref{tab:takes}, \texttt{results/sync\_summary.csv}). Do not use $\Delta_\text{cont}$ or one-second slice indices as a shared time base. Do not treat 178--368\,ppm as the drift of every pair: the nine aligned pairs drift by 190--368\,ppm, and \texttt{flip\_5m} drifts by $-151$\,ppm.
-\item Mask reference dropouts (\texttt{results/integrity.csv}). The baseline feature mask is coarser: it drops a second only when every sample in that second is $\le$2\,LSB.
-\item Split by take. For three-class identification, use leave-one-distance-out; for a sensor change, train and test on different sensors. On these nine takes, three classical models separate the three aircraft on an unseen sidecar-distance take, on the reference and on either of two array slots. Changing the sensor drops the score by an amount that depends on model, direction, slot and take. Changing the array slot does not. That is a reuse limit for this session, not a range or detection result.
-\item Treat distance as a protocol label, and the multi-aircraft takes as unlabeled in time.
-\item The release contains no noise-only recording, so detection (UAS present versus absent) cannot be evaluated on it alone; combine it with an external background set and report the source of the negatives.
-\end{enumerate}
+Reuse of the files requires the following actions.
+Select array channels from \texttt{results/array\_layout.csv}, not by slot index.
+Do not use the six-channel export of the source share.
+Shift the array by $\tau$ and, for analyses that need better than \SI{50}{\milli\second}, resample it by $\dot\tau$ (Table~\ref{tab:takes}, \texttt{results/sync\_summary.csv}).
+Do not use $\Delta_\text{cont}$ or one-second slice indices as a shared time base.
+Do not treat 178--368\,ppm as the drift of every pair: the nine aligned pairs drift by 190--368\,ppm, and \texttt{flip\_5m} drifts by $-151$\,ppm.
+Mask reference dropouts (\texttt{results/integrity.csv}).
+Split by take.
+Treat distance as a protocol label, and the multi-aircraft takes as unlabeled in time.
+The release contains no noise-only recording, so detection cannot be evaluated on it alone.
 
-%==========================================================================
-\section{Limitations}
-Each condition is a single take, so take-to-take variance cannot be estimated, and LODO results confound distance with take.
-The 1\,s segments inside a take are dependent, and no uncertainty across takes was estimated.
-All small-aircraft takes were recorded in one room on one morning; room acoustics, background and aircraft identity are therefore not independent, and models may learn session cues.
+Each condition is a single take, so take-to-take variance cannot be estimated, and leave-one-distance-out results confound distance with take.
+All small-aircraft takes were recorded in one room on one morning.
 The Mini~4 Pro free flight has no guarded counterpart, so the guard is confounded with the flight pattern.
-There is no range, trajectory or attitude log, and no time annotation of the multi-aircraft flights.
-The following acquisition fields were never recorded: Behringer interface and microphone model; ReSpeaker kit, driver version and host; microphone mounting height; separation between the reference microphone and the array; array orientation; room dimensions, surface materials and reverberation time; sensor position in the room; whether the fixed-distance takes were hovers or manoeuvres, and at what height; and what the free flights comprised beyond the sidecar label.
-The array channel order is unknown per take beyond the rotation pattern of Section~\ref{sec:layout}.
-The manufacturer sheet deposited for the Flip takes is the 795\,g FPV sheet, and the Neo block is the 135\,g DJI Neo sheet.
+The following acquisition fields remain missing: Behringer interface and microphone model; ReSpeaker kit, driver version and host; microphone mounting height; separation between the reference microphone and the array; array orientation; room dimensions, surface materials and reverberation time; sensor position in the room; whether the fixed-distance takes were hovers or manoeuvres, and at what height; and what the free flights comprised beyond the sidecar label.
+The deposited Flip and Neo manufacturer sheets do not match the flown classes.
 Version~0.1 does not contain the channel map or the measured offsets.
-The license is not confirmed in the companion repository.
-There is no noise-only recording.
 
-%==========================================================================
-\section{Conclusion}
-CiO-Drone-Acoustic provides thirteen indoor multirotor takes captured simultaneously by two acoustic chains: \SI{49.70}{\minute} of synchronized reference audio and \SI{49.56}{\minute} of synchronized array audio.
-Its validation shows that files labelled as synchronized can be seconds apart, that the nine aligned pairs drift by 190--368\,ppm while \texttt{flip\_5m} drifts by $-151$\,ppm, that the array's channel order rotates between takes, and that level changes little with nominal distance in this room.
-On the nine fixed-distance takes, closed-set identification stays high at each sidecar distance on the reference and on both array slots.
-A change of sensor lowers that score by a class-specific amount that depends on the model, the direction, the slot and the held-out take.
-Those checks describe reuse of this one-take-per-cell indoor session.
-They do not establish range generalization or detection.
+\section*{SOURCE CODE AND SCRIPTS}
 
-\section{Data and code availability}\label{sec:code}
-Audio, catalog, channel audit and manufacturer sheets: \url{https://doi.org/10.5281/zenodo.23170386} (version 0.1).
-The companion repository does not confirm a license for that deposit.
-Validation code and derived tables (\texttt{analysis/}, \texttt{results/}): \url{https://github.com/andrekuros/acustic-detection-dataset-eval}.
-Scripts: \texttt{integrity.py} (format, dropouts, channel layout), \texttt{sync\_check.py} (alignment and drift), \texttt{spectra\_levels.py}, \texttt{features.py} and \texttt{baseline.py}, \texttt{figures.py}.
+Validation code and derived tables are in the companion repository~\cite{ciorepo}.
+That repository has no DOI.
+The scripts are \texttt{integrity.py} (format, dropouts, channel layout), \texttt{sync\_check.py} (alignment and drift), \texttt{spectra\_levels.py}, \texttt{features.py}, \texttt{baseline.py}, and \texttt{figures.py}.
+They use NumPy~\cite{harris2020numpy}, SciPy~\cite{virtanen2020scipy}, scikit-learn~\cite{pedregosa2011sklearn} and Matplotlib~\cite{hunter2007matplotlib}.
+The version numbers of those libraries were not recorded with the result tables.
+Those version fields are missing.
+The dataset DOI is not repeated here.
 
+\section*{ETHICS STATEMENT}
+
+The deposited files are aircraft audio, sidecars, a catalog, a channel audit, and manufacturer sheets.
+The repository does not record an ethics-board review, an exemption, or a human-subjects determination.
+Those ethics fields are missing.
+
+\section*{ACKNOWLEDGEMENTS AND INTERESTS}
+
+Author contributions are to be entered in the IEEE Author Portal using CRediT.
+Funding: not recorded.
+Conflicts of interest: not recorded.
+Corresponding-author e-mail: not recorded.
+IEEE society or council: not recorded.
+
+\balance
 \bibliographystyle{IEEEtran}
 \bibliography{references}
 
